@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.22 (2026-11-30)
+
+### Commission & Shift Duty Fixes
+* **Strict 8-Hour Net Duty Overtime Rule (`startTime`):** Replaced the hardcoded `5:00 PM` cutoff in Commission calculation, Accordion cards, and Reports with strict `shiftDutyThreshold * 60` (`480` min) cumulative net duty (`Available + Catering`, excluding `Break` and `End`/offline intervals) verified at each order's `startTime` (`startedAtMs`), while respecting explicit Admin edits (`isManualOvertimeOverride`).
+* **Split-Shift & Break Interval Preservation:** Fixed `recordRiderTimeIn()`, `recordRiderClockOut()`, and `updateLoginFields()` so same-day re-logins and clock-outs preserve `firstLoginTime`, `firstLoginTimestamp`, and accumulated `workedMinutes`, track exact `dutySessions` & `breakIntervals`, archive daily records to `shiftHistory`, and keep `evaluateEarlyShift()` accurate on split shifts.
+* **Live `2026-11-29` Audit Repair:** Restored Bernard Sabado's wiped morning shift (`472m` net, `0%` penalty) and true morning login timestamps for all `2026-11-29` riders, and updated all `52` `2026-11-29` orders to match strict 8-hour `startTime` overtime eligibility.
+
 ## Version 3.0.21 (2026-11-29)
 
 ### ROTW & Performance Alignment Fixes
