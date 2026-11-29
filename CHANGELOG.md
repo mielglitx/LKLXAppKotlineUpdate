@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.21 (2026-11-29)
+
+### ROTW & Performance Alignment Fixes
+* **ROTW Sunday Rollover Alignment:** Updated `computePreviousWeekMonToSatWindow()` and `computeCurrentWeekKey()` so once Saturday closes (starting Sunday), Rider of the Week evaluates the just-completed Monday–Saturday window and matches Monday's effective week cycle and Performance Tracker rankings.
+* **ROTW Recalculate Respects Live Settings:** Updated `AdminCommissionSettingsDialog` and `evaluateAndSaveRotwWinner()` so **Recalculate** evaluates using the current UI eligibility (`All Couriers` / `By Role` / `Individual`) and `Manual Override Winner` state instead of re-saving stale database settings, auto-clears stale manual overrides on automatic week rollovers, and auto-evaluates on rollover when Admins open Commission Settings.
+* **Paginated Performance Queries:** Paginated `receipts`, `catered_history`, and `logins` queries in `fetchPerformancePeriodDataset()` and `fetchLoginDaysForRange()` so periods with over 500 records never truncate.
+
 ## Version 3.0.20 (2026-11-28)
 
 ### New Features & Fixes
