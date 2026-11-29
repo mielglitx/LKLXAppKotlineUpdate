@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.23 (2026-11-30)
+
+### Commission UI & Date Picker Fixes
+* **Fixed Commission Rules Card Spacing:** Replaced the cramped single-line `Row` in `COMMISSION RULES & PENALTIES` with a wrapping `FlowRow` of compact rule chips so recurring/promo/override indicators no longer squeeze vertically into ~400dp of blank space, and trimmed the clipped header badge.
+* **Native Calendar Date Pickers:** Replaced typed `MM/DD/YYYY` text dialogs across Commission **Select Date**, **Manual Commission Record**, and **Date Penalty** dialogs with one-tap Android calendar `DatePickerDialog` selectors (`Today` shortcut included).
+
 ## Version 3.0.22 (2026-11-30)
 
 ### Commission & Shift Duty Fixes
