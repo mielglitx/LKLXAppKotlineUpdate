@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.24 (2026-11-30)
+
+### ROTW Live Sync & Manual Override Fixes
+* **Live ROTW Settings & Realtime Sync:** Added Supabase Realtime subscription (`settings` / `id=eq.commission`) in `LokalexForegroundService`, lightweight `refreshCoreSettings()` delta sync on `RotationsScreen` (entry, `ON_RESUME`, and manual Refresh), `CommissionScreen`, and `MainScreen` resume, immediate disk cache persistence in `saveSupabaseSetting()`, and `todayDate`-keyed day-of-week resolution so Rider of the Week badges never stay stuck on prior winners across devices or restarts.
+* **Manual Override Lifecycle & Dialog Protection:** Normalized `RotwConfig` (`normalized()`) to clear stale `manualWinnerRiderId`/`manualWinnerRiderName` whenever Manual Override is off, added `clearManualOverride` to `evaluateAndSaveRotwWinner()`, updated `AdminCommissionSettingsDialog` to fetch live settings on open without resetting draft edits, auto-clear and recompute the automatic winner on uncheck, and save manual winner selections immediately.
+* **Live `settings?id=eq.commission` Cleanup:** Cleared stale `isManualOverride` and normalized legacy `"r_allan"` eligibility ID to `"127845"` so Mark Sanqui (`5752315`) stands cleanly as the automatic `2026-W49` winner.
+
 ## Version 3.0.23 (2026-11-30)
 
 ### Commission UI & Date Picker Fixes
