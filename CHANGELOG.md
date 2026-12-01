@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.27 (2026-12-01)
+
+### Video Sending & Bundled Store Menu Improvements
+* **Fixed Video Sending End-to-End:** Updated `cloudflare-worker.js` (`dry-firefly-ee76.lokaledeliver.workers.dev`) `/api/send-reply` to handle `video`, `audio`, and `file` attachments (both hosted HTTPS URLs with automatic multipart `filedata` relay fallback and inline base64 uploads), enforced Messenger's 25 MB limit in `MediaUploadRepository.sendMediaAttachmentDetailed()`, stopped storing multi-MB inline `data:` URIs inside Postgres `customer_chats`, and updated `ChatFeedScreen` video capture to SD quality (`EXTRA_VIDEO_QUALITY = 0`, `20 MB` cap, `60s` limit).
+* **Bundled Store Menu Photos:** Switched `ChatRepository.enqueueStoreMenuBackgroundSend()` from per-page sending to `sendMultiPhotoMessageDetailed()` so menu pictures appear as a single grouped album bubble in-app and dispatch in one `imageUrls` Worker batch request with multi-MID echo deduplication.
+
 ## Version 3.0.26 (2026-12-01)
 
 ### Live Receipt Sync & Overtime Shift Filtering Fixes
