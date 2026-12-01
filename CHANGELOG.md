@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.26 (2026-12-01)
+
+### Live Receipt Sync & Overtime Shift Filtering Fixes
+* **Live Receipt & Commission Synchronization Across Devices:** Subscribed `LokalexForegroundService` to `receipts` Realtime `postgres_changes` (`applyRealtimeReceiptRecord()`), added `refreshReceipts()` on `RotationsScreen` (entry, `ON_RESUME`, and manual Refresh), `MainScreen` (`ON_RESUME` and 15s Rotations safety-net poll), `CateredCustomersScreen` (including today's date), and `forceUncached = true` in `CommissionScreen` so live rider gross pills, Lowest Gross lineup rank, Catered counts, and Commission totals stay in sync immediately.
+* **Strict Manila-Day `dutySessions` & `breakIntervals` Filtering:** Added `filterShiftIntervalsForManilaDate()` in `RiderLoginDaySummary.computeNetDutyMinutesUpTo()`, `parseLoginDaySummary()`, `recordRiderTimeIn()`, `recordRiderClockOut()`, and `recordBreakIntervalTransition()` so stale prior-day intervals (e.g., from mixed APK versions) never carry over and falsely flag new-day orders as Overtime.
+* **Live `2026-12-01` Audit & Repair:** Audited all `7` active `2026-12-01` rider logins (`0` other riders affected), replaced Mark Sanqui's (`5752315`) stale `2026-11-29` `dutySessions` with his `11:57 AM` `2026-12-01` session, and set `isOvertime = false` on `rcpt_1796114320794_6141`.
+
 ## Version 3.0.25 (2026-12-01)
 
 ### Rider Account Type & Role Persistence Fixes
