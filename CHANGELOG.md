@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.28 (2026-12-02)
+
+### Chat Search, Startup Directory Delta Sync & Max Orders Fixes
+* **Missing Chat Cards & Cross-Folder / Remote Search Fix:** Updated `ChatRepository.updateChatMetaFields()` to always patch `updated_at` alongside `data` (and backfilled 7 drifted non-done `customer_chat_meta` rows including Scheduled orders), raised initial `refreshChats(limit = 150)`, and updated `ChatFeedScreen` (`computeFilteredChatFeed` + `ChatFeedRemoteSearchEffect`) so searching scans across all folders (Inbox, Catering, Scheduled, Done, Applicant, Banned) and triggers debounced remote Supabase search (`searchChatsRemote`).
+* **Startup-Only Deletion-Aware Delta Directory Auto-Sync:** Added `DirectoryAndRatesRepository.syncDirectoryOnAppStartup()` (guarded by `AtomicBoolean` to fire strictly once per cold app startup) to delta-sync `customers`, `barangays` (rates), and `stores` metadata with category-slice replacement so additions, edits, and deletions propagate with zero bytes for unchanged categories and **zero** store menu image downloads.
+* **Max Orders (`Active Bookings Limit`) Audit & Fixes:** Subscribed `LokalexForegroundService` to `settings` row `id=eq.bookingLimits` for instant Realtime updates across devices, fixed `getRiderBookingCapacity()` active count under-counting when other riders are in `_activeCateredList`, fixed `computeDynamicMaxActiveForRider()` so all-`₱0` shift starts use the fixed limit and tied riders share the same tier via competition ranking, enforced Max Orders for Team Leaders (`TL`) across `verifyCateringEligibilityLive()`, `catchCustomerAtomically()`, Status Dock, and Catch flows, added `settingsMap` & `activeCateredList` to `ChatFeedScreen` eligibility keys, and clamped `AdminBookingLimitsDialog` input to `1..20`.
+
 ## Version 3.0.27 (2026-12-01)
 
 ### Video Sending & Bundled Store Menu Improvements
