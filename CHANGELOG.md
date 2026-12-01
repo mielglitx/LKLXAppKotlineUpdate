@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.25 (2026-12-01)
+
+### Rider Account Type & Role Persistence Fixes
+* **Fixed `TL -> Rider` Reverts Across Restarts & Roster Polls:** Stopped `refreshRoster()` from overwriting `userType = "rider"` back to stale `cachedRiderProfiles` (`tl`) via timestamp-aware `resolveEffectiveUserType()`, cleared stale `tlPermissions` for non-privileged roles, and taught `applyRealtimeRosterUpdate()` to apply incoming `userType`, `riderName`, and cleared TL powers in real time.
+* **Atomic Cross-Table Role Sync (`riders`, `roster`, `settings.userTypes`):** Unified `updateRiderRole()` and `updateRiderAccount()` onto `persistRiderRoleOrAccountUpdate()`, updating `userType`, `isTL`, `tlAdminPower`, `tlPermissions`, timestamps (`updatedAt` / `lastUpdated`), `settings?id=eq.userTypes`, local disk/memory caches (`updateLocalRiderAccountType()`), and forced `refreshRoster(forceFullConfig = true, bypassWsCache = true)`, plus surfaced real save-error toasts in `AdminManageRidersDialog`.
+* **Live Supabase Cleanup:** Updated **Mark Sanqui (`5752315`)** and **Hero Dinong (`1652288`)** to `userType = "rider"`, `isTL = false`, `tlAdminPower = false`, `tlPermissions = {}` across `riders`, `roster`, and `settings?id=eq.userTypes`.
+
 ## Version 3.0.24 (2026-11-30)
 
 ### ROTW Live Sync & Manual Override Fixes
