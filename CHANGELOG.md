@@ -1,5 +1,10 @@
 # Lokalex App Release Notes
 
+## Version 3.0.31 (2026-12-03)
+
+### Chat Scroll Position Fix When Loading Past Messages
+* **Preserved Scroll Position on Older-Message Pagination:** Removed the unconditional `LaunchedEffect(displayMessages.size)` scroll-to-bottom override in `ChatConversationPane.kt`, keyed near-bottom auto-scroll strictly on `displayMessages.lastOrNull()?.id` (ignoring `isLoadingOlder`), and cleared `isLoadingOlder` before `scrollToItem(newFirstIndex, prevScrollOffset)` in `ChatFeedScreen.kt` so scrolling up to load past messages stays anchored right where the user is reading instead of jumping back to the last message.
+
 ## Version 3.0.30 (2026-12-03)
 
 ### Catering Exit Confirmation Modal & Catch Notification Auto-Cancel
