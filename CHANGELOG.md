@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.32 (2026-12-03)
+
+### Per-Hub Isolated Rates Directory & Live Chat False-Failed Send Fix
+* **Per-Hub Isolated Rates / Barangays Directory & Independent Hub Selection:** Added per-device local hub selection (`selectedLocalHub` in `SharedPreferences`) accessible to all users via **Main Hub** in both the Preferences menu (`LokalexMenuDialog`) and the **Directory → Rates** header (`DirectoryDialog`), while registering new hubs into shared `settings.startingHubs`. Routed `barangays` (Rates) reads, delta syncs, upserts (`POST /rest/v1/directory`), and deletes through `resolveBarangaysBucketId()` — keeping Camiling on the legacy `"barangays"` bucket and isolating every new hub under `"barangays_<slug>"` while keeping `customers` and `stores` shared.
+* **Fixed Live Chat False "Sending Failed" Badges on Delivered Messages:** Switched `ChatRepository.dispatchToPageWorker()` text sends from the `8s` client to `workerSyncClient` (`30s` read timeout) to prevent false timeouts on slow Meta Graph API responses, updated `ChatMessage.mergeDuplicateMessages()` in `ChatMeta.kt` to automatically heal `failed` optimistic bubbles to `"sent"` whenever a confirmed Meta `is_echo` (`metaMid`) arrives even if `deliveryStatus` is null, added confirmed-echo recovery in `sendMessageDetailed()` before stamping `"failed"` in Supabase, and guarded `ChatFeedScreen.dispatchTextMessage()` so late HTTP errors never overwrite already-confirmed messages back to failed.
+
 ## Version 3.0.31 (2026-12-03)
 
 ### Chat Scroll Position Fix When Loading Past Messages
