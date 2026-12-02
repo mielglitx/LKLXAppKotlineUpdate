@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.30 (2026-12-03)
+
+### Catering Exit Confirmation Modal & Catch Notification Auto-Cancel
+* **Catering Exit Confirmation Modal (`Available`, `Break`, `End Shift`):** Added `CateringExitConfirmDialog` and upgraded `EndShiftConfirmDialog` so whenever a rider currently catering taps **Available**, **Break**, or **End Shift**, a confirmation modal displays customers who already have a receipt (will be marked **Done** + sent the **auto-end message**) and prominently lists any customers without a receipt / unserved yet (will be marked **Cancelled** if the rider still proceeds), backed by `partitionActiveCateredCustomersForRider()` and `resolveActiveCateringForStatusExit()`.
+* **Fixed Lingering Catch Customer Notifications & SOS Banner:** Switched `ChatAlertNotifier.postCatchCustomerAlert()` to a stable per-customer notification ID & tag (`catch_<id>`), added `cancelCatchCustomerAlert()` wired into `LokalexForegroundService` Realtime updates, `ChatRepository.refreshChatsDelta()`, `catchCustomerAtomically()`, and `cancelCatchRequest()`, and replaced sticky `||` merges in `ChatRepository`, `RosterAndShiftRepository`, and `ActiveCateringLocalCache` with authoritative winner state so caught/cancelled orders immediately clear both the Android notification and in-app Catch SOS banner.
+
 ## Version 3.0.29 (2026-12-02)
 
 ### Historical Commission Rate Preservation & Chat Reply Fix
