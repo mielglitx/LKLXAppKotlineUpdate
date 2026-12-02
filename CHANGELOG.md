@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.29 (2026-12-02)
+
+### Historical Commission Rate Preservation & Chat Reply Fix
+* **Commission Settings No Longer Alter Old Records:** Added effective-timestamp settings history (`appendSettingsHistory()` / `resolveSettingsSnapshotForTimestamp()`) across Commission Settings, ROTW, and Part-Timer Fixed Rate saves, plus immutable per-receipt rate snapshots (`appliedRegularPercent`, `appliedOvertimePercent`, `appliedCommissionPercent`, `appliedRuleSource`) on `Receipt` and `saveReceiptToSupabaseDetailed()`. Wired per-receipt rate resolution (`resolveRateForReceipt()`) across `CommissionScreen`, `CommissionAccordionCards`, and `CommissionReportFormatter` so changing Commission Settings applies strictly to new orders saved after the change while preserving all prior records.
+* **Unblocked Chat Replies Under FIFO + Automatic Max Booking:** Removed the `verifyCateringEligibilityLive()` booking-limit/queue block from `ChatFeedScreen.guardSendAction()` so riders are never blocked from replying to customers (while keeping banned customers, other riders' assigned customers, and Cater / Catch limits enforced), updated `isMyCateredChat()` to also recognize active customers on `effectiveCurrentRider.customerName`, and restricted `getRiderBookingCapacity()` roster counting to `matchedRoster.isCatering == true` so stale roster customer names never falsely flag Available riders as `1/1 FULL`.
+
 ## Version 3.0.28 (2026-12-02)
 
 ### Chat Search, Startup Directory Delta Sync & Max Orders Fixes
