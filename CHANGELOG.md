@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.33 (2026-12-03)
+
+### Smart Cart Receipt Database Logging Fix (Save Image & Repeat Orders)
+* **Log Receipts on Save Image:** Updated `CartReceiptScreen.onSaveImage` so saving a non-sample receipt PNG to `Pictures/Lokalex` also logs the receipt to Supabase (`ensureReceiptLogged(isSent = false)`) and notifies the rider whether it synced to the database or needs an online sync via **Done**.
+* **Fixed Skipped & Overwritten Repeat/Edited Receipts:** Added `loggedSignature` and `loggedAtMs` to `CustomerCartDraft` with `buildReceiptLogSignature()`, `shouldSkipReceiptLog()`, and `resolveReceiptIdForSave()` in `CartReceiptModelsAndRenderer.kt`. Edited receipts within 15 minutes update the existing receipt row cleanly without duplicates, while repeat orders for the same customer > 15 minutes later allocate a brand-new `receiptId` instead of being silently skipped or overwriting the earlier order.
+
 ## Version 3.0.32 (2026-12-03)
 
 ### Per-Hub Isolated Rates Directory & Live Chat False-Failed Send Fix
