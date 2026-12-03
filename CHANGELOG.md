@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.34 (2026-12-04)
+
+### App Performance, Smooth Scrolling & Responsiveness Optimization
+* **Eliminated Background Disk & Lock Storms:** Debounced `DataUsageTracker` `SharedPreferences` saves to every 30s off-lock on `Dispatchers.IO` (capped in-memory records at 2,000, skipped stack-trace walking in release builds unless Trace is active), moved startup cache hydration off the Main thread, dispatched Realtime WebSocket `onMessage` handling onto an ordered background dispatcher, throttled `ChatMessageLocalCache` expired-message purges to once per 10 minutes on reads, and skipped unchanged `roster_cache.json` / `logins_today_cache.json` disk rewrites while respecting healthy Realtime WebSocket connections during foreground polling.
+* **Smoother Typing, Scrolling & Zero-Jank UI:** Replaced `MainScreen`'s unconditional 1-second full-app ticker with an event-driven cooldown wakeup, memoized `RotationsScreen` rider slices and adaptive countdown ticks, switched ROTW/Day-Off decorative borders to `drawWithCache`, memoized `ChatFeedScreen` / `ChatThreadListPane` thread resolution, category counts, and pre-compiled regexes, debounced Smart Cart draft saves (300ms on `Dispatchers.IO`, flushed on exit), memoized `CommissionScreen` period totals into a single pass, and moved gallery/profile/GCash QR photo decoding & compression off the Main thread.
+
 ## Version 3.0.33 (2026-12-03)
 
 ### Smart Cart Receipt Database Logging Fix (Save Image & Repeat Orders)
