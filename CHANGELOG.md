@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.39 (2026-12-04)
+
+### Logical Multi-Camera 0.6x Physical Routing & System Ultrawide Fallback
+* **True `0.6x` Physical Sub-Sensor Routing (`Camera2Interop.Extender.setPhysicalCameraId`):** Fixed `findUltrawideLensCandidate()` previously discarding sub-cameras from `CameraInfo.physicalCameraInfos`, `Camera2CameraInfo.getCameraCharacteristicsMap()`, and `CameraManager.getCameraIdList()` that weren't listed in top-level `availableCameraInfos`. Logical multi-camera phones that expose `0.6x` strictly as a sub-sensor now bind directly via `setPhysicalCameraId` both when tapping `0.6x` and when pinching out below `1.0x`.
+* **Live `ZoomState` Observer + System `0.6x` Fallback:** Added asynchronous `zoomState` observation in case a device publishes `minZoomRatio < 0.95f` after session start, plus a `Sys 0.6x` pill (and a one-time pinch-out notice) on OEM HALs (e.g., Vivo/Oppo/Realme) that restrict third-party apps from accessing the physical `0.6x` hardware sensor.
+
 ## Version 3.0.38 (2026-12-04)
 
 ### Camera Viewport Clipping Fix (Portrait & Landscape) + Pinch-to-Zoom 0.6x Lens Switching
