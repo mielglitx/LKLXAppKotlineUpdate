@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.37 (2026-12-04)
+
+### Rider Weekly Attendance Schedules, Adaptive Landscape Camera, 0.6x Lens & Screen Bounds Fix
+* **Rider Weekly Attendance Schedule & Anti-Loophole Enforcement:** Added manual 7-day (`M T W Th F Sa Su`) per-rider attendance scheduling in **Menu → Attendance Schedule** (applies to Riders, Part-Timers, and Team Leaders; Admins & Inspectors are exempt) with live Realtime sync and admin **Allow Today / Revoke Today** overrides that automatically reset at midnight (`Asia/Manila`). Enforced schedule restrictions across **Available (Time In)**, **Manual Catering**, **Chat Catering**, and **Catch Customer** so restricted riders cannot work around blocks.
+* **True Landscape & Portrait Camera Overhaul (`LiveCameraCaptureDialog`):** Switched camera orientation handling to hysteresis (`±20°` deadzones) + 400 ms settle debounce driving adaptive **Portrait** (`Column` Top Bar → Viewfinder → Bottom Bar) and **Landscape** (`Row` Left Controls Rail → Viewfinder → Right Shutter Rail) layouts with **Lock Orientation** support — eliminating portrait-stuck elements and off-screen shutter clipping.
+* **Physical `0.6x` Ultrawide Camera Detection & Lens Toggle:** Added `Camera2CameraInfo` physical rear lens focal-length inspection (`findPhysicalUltrawideCameraId`) alongside logical `zoomState.minZoomRatio < 0.95f` so devices exposing ultrawide as a separate rear camera ID now show and switch `0.6x / 1x` cleanly while always defaulting to `1x`.
+* **Fixed Screen Bounds Clipping on Android 15 Dialogs (`FullscreenEdgeToEdgeDialog`):** Added `LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS` / `SHORT_EDGES`, transparent system bars, and `WindowInsets.safeDrawing` padding plus structured `Column(weight(1f))` composition across `LokalexPhotoEditorDialog`, `LiveCameraCaptureDialog`, `EditImageDialog`, `FullscreenPhotoViewerDialog`, `FolderPhotoPickerDialog`, `VideoPlayerDialog`, `PdfViewerDialog`, and `AdminShiftScheduleDialog` so bottom `Apply`, `HD On`, `Send to Customer`, and shutter buttons never clip off-screen.
+
 ## Version 3.0.36 (2026-12-04)
 
 ### Ghost Chat & Receipt QR Fixes, Bundled Photo Overhaul, Camera Modal Upgrade & Media Editors
