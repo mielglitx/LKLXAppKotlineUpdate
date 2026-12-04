@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.35 (2026-12-04)
+
+### Live Chat View Stuttering, Typing & Scrolling Performance Fix
+* **Eliminated Always-Running 60–120 FPS Animations:** Gated `AnimatedRefreshIconButton`'s `rememberInfiniteTransition()` strictly behind `if (isSpinning)` (stopping 3 simultaneous refresh buttons in Live Chat from running infinite frame callbacks while idle) and switched both `AnimatedRefreshIconButton` and `TypingIndicatorBanner` to GPU `graphicsLayer` transforms with zero per-frame recompositions.
+* **Instant Typing & Zero Full-Screen Keystroke Recompositions:** Isolated composer `inputTextState` into a dedicated `ChatComposerInputAndSend` leaf composable and switched the rider typing indicator to `snapshotFlow { inputTextState.value }.collectLatest` so typing no longer recomposes `ChatFeedScreen`, `ChatThreadListPane`, `ChatConversationPane`, or visible message bubbles.
+* **Offloaded Send/React SQLite I/O & Optimized Message Scrolling:** Moved `ChatMessageLocalCache.saveMessage()` on Send and React off the Main thread onto `Dispatchers.IO`, scoped `roomMessagesFlow` collection strictly to the active room (ignoring background updates in other threads), replaced $O(M \times N)$ reply quote scans with an $O(1)$ lookup map, switched chat timestamps/dividers to zero-allocation `java.time.format.DateTimeFormatter`, gated bubble `DropdownMenu` behind `if (isContextMenuOpen)`, and memoized reaction pills, seen-by timestamps, quoted snippets, and video thumbnail models.
+
 ## Version 3.0.34 (2026-12-04)
 
 ### App Performance, Smooth Scrolling & Responsiveness Optimization
