@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.38 (2026-12-04)
+
+### Camera Viewport Clipping Fix (Portrait & Landscape) + Pinch-to-Zoom 0.6x Lens Switching
+* **Fixed Elements Behind Camera Viewfinder (`LiveCameraCaptureDialog`):** Added strict View + Compose clipping (`Modifier.clipToBounds()` on both `CameraPreviewViewport` and `AndroidView`, plus `previewView.clipToOutline = true` / `ViewOutlineProvider.BOUNDS` / `clipChildren = true`), elevated Portrait Top/Bottom bars and Landscape Left/Right rails with `Modifier.zIndex(1f)` + opaque `Color.Black` surfaces, and widened the Landscape Left Controls Rail to `152.dp` so `Switch Camera`, `Flash`, `Land`, and `EV Slider` never sit behind an overflowing camera preview.
+* **Pinch-to-Zoom with Automatic `0.6x` Ultrawide Switching:** Added `detectTransformGestures` pinch-to-zoom directly on the camera viewfinder (`1.0x` to `maxZoomRatio`) that automatically switches to the `0.6x` ultrawide lens whenever the user zooms away below `1.0x` (supporting both logical zoom and split physical rear sensors, and cleanly returning to `1.0x` when zooming back in).
+* **Enhanced `0.6x` Lens Detection:** Updated `findPhysicalUltrawideCameraId()` to also evaluate sensor FoV (`SENSOR_INFO_PHYSICAL_SIZE / focalLength`), `CameraInfo.intrinsicZoomRatio`, and `CameraInfo.physicalCameraInfos`.
+
 ## Version 3.0.37 (2026-12-04)
 
 ### Rider Weekly Attendance Schedules, Adaptive Landscape Camera, 0.6x Lens & Screen Bounds Fix
