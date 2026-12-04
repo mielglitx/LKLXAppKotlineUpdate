@@ -1,5 +1,14 @@
 # Lokalex App Release Notes
 
+## Version 3.0.36 (2026-12-04)
+
+### Ghost Chat & Receipt QR Fixes, Bundled Photo Overhaul, Camera Modal Upgrade & Media Editors
+* **Fixed Ghost `"Customer..."` Inbox Chats & Manual Catering Safety:** Stopped `fetchRecentGlobalMessages()` from synthesizing fake Inbox `"Customer <id>"` threads for Done/outgoing-only farewell rows, blocked non-Messenger/manual IDs in `sendEndChatAutoMessageIfEnabled()` and `sendMessageDetailed()`, guarded `updateChatMetaFields()` with `allowCreate = false` so manual customers never create ghost `customer_chat_meta` rows, and cleaned up existing synthetic ghost rows in Supabase.
+* **Fixed Invalid Receipt QR Codes:** Removed the fake decorative `generateInstaPayQrBitmap()` noise generator and hardcoded `"09120600138"` fallback; receipts now render a QR box strictly when the rider has uploaded a real GCash QR screenshot and show clean text-only GCash details otherwise.
+* **Fixed Bundled Photo Sending (Android + Cloudflare Worker `dry-firefly-ee76`):** Deployed Worker fixes enabling multipart `filedata` relay fallback for images, 24-hour `MESSAGE_TAG` retry on attachments, and synchronous `midIndex` writes to prevent echo-split duplicate bubbles; unified multi-photo gallery selection onto the bundled `sendMultiPhotoMessageDetailed()` pipeline.
+* **Camera Modal Overhaul (`LiveCameraCaptureDialog`):** Fixed half-cut-off shutter button on Android 15 edge-to-edge (`decorFitsSystemWindows = false` + safe bottom insets), prevented portrait/landscape glitching via Activity portrait lock + hysteresis/debounced `OrientationEventListener` + **Lock Orientation** toggle, added **`0.6x` / `1x`** ultrawide lens toggle, and bound `UseCaseGroup` with `previewView.viewPort` + `image.cropRect` so captures match the selected lens 1:1.
+* **Video File Picker & Photo Editor Enhancements:** Added **Select Video File** alongside **Record Video** (with 25 MB validation and MIME/extension detection), added **Edit & Save** for Store Directory menu photos (`StoreMenuGridManagerDialog`), and added direct **Send to Customer** from Chat photo editing (`LokalexPhotoEditorDialog`).
+
 ## Version 3.0.35 (2026-12-04)
 
 ### Live Chat View Stuttering, Typing & Scrolling Performance Fix
