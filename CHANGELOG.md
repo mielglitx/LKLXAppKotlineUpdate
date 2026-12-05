@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.41 (2026-12-05)
+
+### Faster Startup Chat Loading, Lag-Free Typing & Live Customer Portals
+* **Instant Parallel Chat Fetch on App Open (`MainScreen`, `LokalexRepository`):** Starts fetching `customer_chat_meta` immediately in parallel on app launch instead of queuing behind disk config hydration, settings, queue settings, and roster downloads, and removes duplicate startup downloads via `skipInitialBootstrap` (with zero local inbox disk snapshot).
+* **Smooth, Lag-Free Typing & Room Switching (`ChatRepository`, `ChatFeedScreen`, `ChatConversationPane`, `ChatThreadListPane`, `LokalexHeader`, `MainScreen`):** Stopped local rider typing status from mutating `_chatList` and isolated typing state inside `ChatRoomHeaderSubtitle`, isolated 5-second data-usage and 15-second advance-order alarm timers into leaf composables, moved SQLite room cache reads off the UI thread, replaced heavy room-open 500-thread `forceMessageUpdate` calls with lightweight single-room delta sync, debounced customer search (150ms), and capped composer height (`maxLines = 5`).
+* **Rider Login Label Clarity (`LoginScreen`):** Updated the rider login signup button from `"Create a Customer Account"` to `"Apply as a Lokalex Rider"`.
+* **Live Customer Hub & Store Menus Web Portals (`hub.lokalexdeliver.com`, `menu.lokalexdeliver.com`):** Launched live Cloudflare Workers backed by Supabase for customer signup/login/ordering/order tracking (`https://hub.lokalexdeliver.com`) and saved store menus (`https://menu.lokalexdeliver.com`).
+
 ## Version 3.0.40 (2026-12-05)
 
 ### Live Customer Map Sharing Portal (`map.lokalexdeliver.com`) & Live GPS Tracking
