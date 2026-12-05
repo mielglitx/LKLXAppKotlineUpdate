@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.40 (2026-12-05)
+
+### Live Customer Map Sharing Portal (`map.lokalexdeliver.com`) & Live GPS Tracking
+* **Hosted Customer Map Web Portal (`https://map.lokalexdeliver.com`):** Deployed the Cloudflare Worker `lokalex-customer-map` connected to `map.lokalexdeliver.com` and Supabase (`map_calculations` & `live_sessions`), providing mobile-first Leaflet/OpenStreetMap pages for **Customer Drop-Pin (`/pin/<id>`)** (1-tap GPS + draggable pin + landmark note + automatic Haversine distance/fare + Google Maps link preview + Messenger-to-Chrome banner) and **Live Rider GPS Tracking (`/track/<sessionId>`)** (live 4-second rider location updates, distance/ETA HUD, and optional mutual **"Share My Pin With Rider"**).
+* **Fixed `map_calculations` Sync & Removed Fake Placeholders (`MapCalcDialog`):** Fixed the broken `refreshMapCalculations()` query (removed nonexistent `created_at` column), removed hardcoded `#104`/`#103` sample items, added 8-second live refresh while open, and added **Open Maps**, **Copy Pin**, and **Copy Link** controls on each real customer pin record.
+* **Fixed Share Location & Live GPS Session Broadcasting (`ShareLocationDialog`, `LiveGpsSessionDialog`, `LokalexRepository`):** Replaced dead `lokalex.ph` URLs with real `https://map.lokalexdeliver.com/pin/<id>` & `/track/<sessionId>` links backed by Supabase, and wired `startLiveGpsSession()` / `stopLiveGpsSession()` so active Live GPS sessions broadcast live rider GPS every 8 seconds and surface customer-shared pins directly in the app.
+
 ## Version 3.0.39 (2026-12-04)
 
 ### Logical Multi-Camera 0.6x Physical Routing & System Ultrawide Fallback
