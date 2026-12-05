@@ -1,5 +1,10 @@
 # Lokalex App Release Notes
 
+## Version 3.0.42 (2026-12-05)
+
+### Cleaner Delivery Rates Modal
+* **Removed Base Rates Overview Card (`ChatFeedScreen`):** Removed the static Base Rates Overview section from `ChatDeliveryRatesDialog` so riders go directly to the municipality filters, search bar, and live Supabase barangay delivery rate list.
+
 ## Version 3.0.41 (2026-12-05)
 
 ### Faster Startup Chat Loading, Lag-Free Typing & Live Customer Portals
