@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.46 (2026-12-07)
+
+### Reworked Rider Penalty System & Customer Google Maps Link Fix
+* **Auto-Applied Rider Penalties on Catering (`ReceiptAndCommissionRepository`, `RosterAndShiftRepository`, `ChatRepository`, `LokalexForegroundService`):** Queued penalties automatically activate when a rider logs in and starts catering a customer (multiple pending penalties activate together on that shift), and sync in real time across devices via Supabase `commission_penalties`. Penalties added while a rider is already logged in & catering today apply immediately to today's shift, with an optional **"Defer to next shift instead"** checkbox to queue them for the next catering shift.
+* **Fixed Amount (`₱`) & Live Whole-Shift Percentage (`%`) Deductions (`CommissionScreen`, `CommissionAccordionCards`, `CommissionReportFormatter`):** Percentage penalties dynamically recalculate live against the rider's entire shift gross as deliveries complete rather than freezing at creation time, and inline **Sanctions & Penalties** breakdowns + badges now appear directly on each rider's Commission Accordion Card and text reports.
+* **Full-Screen Per-Rider Penalties Manager (`AdminPenaltiesDialog`, `LokalexMenuDialog`, `MainScreen`):** Added a dedicated **⚖️ Rider Penalties** manager accessible from both the **Commission** screen and the **Admin Menu**, listing every rider's **Pending**, **Active Today**, and **Past / Waived** penalties with Add, Edit, and Waive/Remove actions.
+* **Customer Google Maps Link Persistence & Legacy Fallback (`DirectoryAndRatesRepository`):** Fixed customer directory saves dropping `mapLink` on edits/updates, prevented blank saves from overwriting existing pins, preserved multi-location `locations[]` arrays, and added automatic fallback extraction across legacy directory fields and snake_case keys.
+
 ## Version 3.0.45 (2026-12-06)
 
 ### Instant Order Lineup Badges & Real-Time Sync Fix
