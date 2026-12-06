@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.43 (2026-12-06)
+
+### Prevented Doubled Receipts on Edited Active Orders
+* **Same-Session Receipt Overwrite (`CartReceiptScreen`, `CartReceiptModelsAndRenderer`, `ReceiptAndCommissionRepository`):** Editing or re-sending an active receipt no longer creates a second row after 15 minutes (`RECEIPT_EDIT_REUSE_WINDOW_MS`) or 10 minutes (`saveReceiptToSupabaseDetailed`). As long as the customer's receipt is still uncompleted or matches the same active catering session (`startedAtMs`), saving updates the canonical receipt in place.
+* **Session-Based Receipt & Commission Deduplication (`Receipt.deduplicateReceipts`):** Receipts sharing the same rider, customer, date, and `startedAtMs` catering session now collapse to a single canonical entry even when corrected >5 minutes later or with updated fee amounts, keeping the newest corrected record while preserving completion (`doneTime`, `duration`, `completedAtMs`).
+
 ## Version 3.0.42 (2026-12-05)
 
 ### Cleaner Delivery Rates Modal
