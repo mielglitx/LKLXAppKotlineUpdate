@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.45 (2026-12-06)
+
+### Instant Order Lineup Badges & Real-Time Sync Fix
+* **Reactive & Instant Lineup Badges (`ChatFeedScreen`, `ChatRepository`):** Wrapped lineup rank calculation in `derivedStateOf` so `#1 / #2 / #3` badges recalculate and re-sort immediately on every chat change, applied instant optimistic UI updates with automatic rollback on network errors, and removed the redundant 500-chat full re-download after toggling lineup.
+* **Fixed Real-Time Overwrite & Suppressed Echoes (`ChatRepository`, `LokalexForegroundService`):** Fixed `applyRealtimeChatMetaUpdate` and `mergeCanonicalChatMeta` (with `serverUpdatedAtMs` tie-breaking) so older local rows never overwrite incoming live lineup changes when the message timestamp is unchanged, and ensured lineup changes on already-read threads are never skipped as read-receipt-only echoes.
+
 ## Version 3.0.44 (2026-12-06)
 
 ### Automatic Customer Order Lineup Badges & Individual Multi-Booking Settings
