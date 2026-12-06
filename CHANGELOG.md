@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.47 (2026-12-07)
+
+### Accessible In-App Downgrade, Live Version Catalog & Guided 2-Step Downgrade
+* **Always-Accessible Version Selector (`LokalexMenuDialog`):** Renamed `"Check App Update"` to **"App Updates & Versions"** and opened `AppUpdateDialog` after every check — whether a newer release is found, the app is already up to date, or offline — so riders can always access recent builds and downgrade controls.
+* **Live `version.json` Release List (`ApkUpdateDownloader`, `AppUpdateDialog`):** Parsed `releases[]` from `version.json` on both `200` and cached `304` responses to show recent builds (including `v3.0.46`, `v3.0.45`, `v3.0.44`, `v3.0.43`) with exact verified `apkUrl` links instead of relying only on stale hardcoded changelog entries.
+* **Guided 2-Step Android Downgrade (`ApkUpdateDownloader`, `AppUpdateDialog`):** Replaced direct overwrite downgrades (which Android blocks) with a clear 2-step flow: **Step 1: Save `Lokalex-v<version>.apk` to the phone's public `Downloads` folder** (`MediaStore.Downloads` on Android 10+, `DIRECTORY_DOWNLOADS` on Android 8–9) or open in Browser so the APK survives app uninstall → **Step 2: Launch Uninstall Current App**, ready to install the saved APK directly from `Downloads`.
+
 ## Version 3.0.46 (2026-12-07)
 
 ### Reworked Rider Penalty System & Customer Google Maps Link Fix
