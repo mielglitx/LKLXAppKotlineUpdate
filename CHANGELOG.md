@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.44 (2026-12-06)
+
+### Automatic Customer Order Lineup Badges & Individual Multi-Booking Settings
+* **Automatic Customer Order Lineup Badges (`ChatMeta`, `ChatRepository`, `ChatThreadListPane`, `ChatConversationPane`, `ChatFeedScreen`):** Any logged-in rider can 1-tap add or remove waiting `Inbox` customers in the Order Lineup from the expanded thread card (`📋 Lineup Customer`) or the conversation `⋮` menu (`• + Lineup Customer`). Queued customers automatically receive FIFO numbered badges (`#1 LINEUP`, `#2 LINEUP`, `#3 LINEUP`…) based on when they were lined up, float to the top of Inbox in order, and auto-clear whenever catered, marked Done, Cancelled, Banned, or moved to Applicant/Scheduled.
+* **Individual Per-Rider Multi-Booking Settings (`BookingLimitsConfig`, `RosterAndShiftRepository`, `AdminBookingLimitsDialog`, `RotationsComponents`):** Reworked **Active Bookings Limit** (`Max Orders`) into a full-screen dialog with General settings (`Off`, `Fixed 1–20`, `Auto Income-Based`) plus per-rider overrides (`General`, `Fixed`, `Auto`, `No Limit`). Turning General Limit OFF gives General riders no limit while individual caps remain enforced, and Rotations cards display `★` / `∞ ★` on individually configured riders.
+
 ## Version 3.0.43 (2026-12-06)
 
 ### Prevented Doubled Receipts on Edited Active Orders
