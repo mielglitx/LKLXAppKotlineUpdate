@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.48 (2026-12-07)
+
+### Quick Clock-In & Cater, GCash QR Auto-Crop, Rider Contact & Password Setup Fixes
+* **Quick Clock-In / End Break & Cater (`QuickClockInAndCaterDialog`, `RosterAndShiftRepository`, `ChatFeedScreen`, `MainScreen`):** Logged-off (`Offline`/`End`) or `Break` riders tapping **Cater** on a customer (or `Catering` in the status dock) now get a 1-tap `Clock In & Cater` / `End Break & Cater` confirmation that sets their status to `Available` first (recording official Time-In / closing Break and checking attendance schedules and queue fairness for non-admins, while Admins bypass the queue) before catering.
+* **Automatic GCash QR-Code-Only Auto-Crop (`QrCodeAutoCropper`, `RiderGCashDetailsDialog`, `CartReceiptScreen`):** Added ML Kit QR code detection (with monochrome matrix fallback) to automatically crop uploaded GCash screenshots tightly to only the clean square QR code with a pure-white quiet zone (stripping blue card frames, headers, and phone UI), warns if no QR code is detected, and auto-crops uncropped existing QR images on load and receipt rendering.
+* **Rider Contact Number Fallback Fix (`RiderProfileDialog`, `GCashDialog`):** Removed the hardcoded `09128690972` default fallback so riders without a saved phone number show `"No contact number set"` (with the Call button hidden) and empty GCash inputs instead of displaying another rider's number, and kept both `phone` and `phoneNumber` synced on profile saves.
+* **First-Time & Reset Password Setup Flow (`LoginScreen`, `LokalexRepository`, `AdminManageRidersDialog`, `MainScreen`):** Enabled Sign In on passwordless rider accounts (newly created or password removed by Admin) to open a `"Create Your Password"` dialog requiring **New Password + Confirm Password** (preventing silent single-entry typos), plus optional initial/direct password controls in Admin Manage Riders.
+
 ## Version 3.0.47 (2026-12-07)
 
 ### Accessible In-App Downgrade, Live Version Catalog & Guided 2-Step Downgrade
