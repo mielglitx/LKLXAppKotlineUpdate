@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.49 (2026-12-08)
+
+### Screen-Off Push Notifications & Sound Reliability Fixes
+* **Fixed FCM Push Registration & Rider Identity Sync (`FcmTokenManager`, `LokalexForegroundService`, `LoginScreen`, `MainScreen`):** Fixed the `riderId`/`riderName` vs `rider_id`/`rider_name` preference key mismatch that prevented phones from registering FCM push wakeups or loading rider identity on background restarts; immediately syncs FCM token and updates the background service on rider/store login and deactivates the token cleanly on logout.
+* **Reliable Screen-Off Notification Sounds & Wake-Locked Chime Playback (`LokalexChimeSynthesizer`, `ChatAlertNotifier`, `AndroidManifest`):** Added a bounded `PARTIAL_WAKE_LOCK` (`Lokalex:ChimePlaybackWake`) during custom chime playback so Android does not sleep mid-sound, routed background/screen-off Default Notification Sound alerts (including Advance Order, Catch Customer SOS, and #1 in Line alerts) through Android's sound-enabled `lokalex_alerts_channel` without double-ringing, and updated the default FCM manifest notification channel to `lokalex_alerts_channel`.
+* **Screen-Off & Lock-Screen Foreground Detection (`MainActivity`, `LokalexForegroundService`, `LokalexFirebaseMessagingService`, `LokalexKeepAliveReceiver`, `ChatAlertNotifier`):** Added `MainActivity.isAppVisiblyForeground(context)` checking `PowerManager.isInteractive` and `KeyguardManager.isKeyguardLocked` so incoming messages arriving while the screen is off or locked over an open app still trigger full lock-screen notifications and sound.
+
 ## Version 3.0.48 (2026-12-07)
 
 ### Quick Clock-In & Cater, GCash QR Auto-Crop, Rider Contact & Password Setup Fixes
