@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.51 (2026-12-08)
+
+### Automatic Penalty Deductions & Full Rider Credit History
+* **Full Credit History with Exact Date & Time:** Riders can now track every credit top-up, order fee, penalty deduction, and refund inside the upgraded full-screen **My Credit Wallet**. Transactions are grouped by day (**Today**, **Yesterday**, and earlier dates) showing the exact Philippine date and time it happened, who made the change, and the updated balance after every single entry.
+* **Easy Access, Totals & Filters for Riders:** Riders can open **My Credit Wallet** right from their **Commission** screen (or the Menu) even when their balance is healthy. Inside, they can see quick totals for **Top-Ups**, **Deductions**, and **Penalties**, filter their history by type, and tap **Refresh** anytime for the latest balance.
+* **All Penalties Automatically Deduct From Credits:** Fixed penalties, multi-day split or daily penalties, percentage penalties, manual commission penalties, and early-out penalties now automatically deduct from each rider's credit balance as soon as they apply on a catered day (and refund automatically if removed or cleared). This works even while the catering block switch is still OFF, so balances stay up to date ahead of time — with built-in protection against double-charging.
+* **Clear Deduction Status for Admins:** Each penalty card in **Rider Penalties** now shows a clear badge indicating whether it has already been deducted from the rider's credits or will deduct on their next delivery, and Admins also have a quick **Sync** button in **Rider Credits** to verify today's active penalties on demand.
+
 ## Version 3.0.50 (2026-12-08)
 
 ### Multi-Day Penalties & Prepaid Rider Credit Wallet
