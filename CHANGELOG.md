@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.50 (2026-12-08)
+
+### Multi-Day Penalties & Prepaid Rider Credit Wallet
+* **Penalties Split Across Catered Days:** Admins can now choose to split a total penalty across multiple days (for example, ₱500 split across 5 days = ₱100 per day) or set a fixed daily penalty (₱ or %) for a chosen number of days. Only days when the rider actually caters a customer are counted — days off and absences are skipped automatically, and catering multiple customers on the same day only counts as one day.
+* **Remove Penalties Instead of Waive:** Admins can now permanently **Remove** penalties instead of waiving them. For a multi-day penalty already in progress, Admins can choose either **Remove Remaining Days Only** (stops upcoming days while keeping past days on record) or **Remove Entire Penalty** (removes it completely and refunds any credit deductions).
+* **Prepaid Rider Credit Wallet & Safety Limit:** Added a new **Rider Credits** manager in the Admin Menu where Admins can top up, deduct, or set each rider's prepaid credit balance and turn on a two-level safety threshold: riders see a **Low Credit Warning** banner when their balance gets low, and catering is automatically paused if their balance drops below the minimum required amount until an Admin tops them up. (Starts turned OFF so active riders are not locked out before Admins load starting balances; Admins and exempted riders can always cater.)
+* **Automatic Deductions & Live Rider Wallet:** When turned on, company fees from completed deliveries and active penalties automatically deduct from the rider's credit wallet (updating automatically if a receipt is edited and refunding if voided or removed). Riders can check their live balance and transaction history anytime under **Actions → My Credit Wallet**, and Admin top-ups unlock catering right away.
+
 ## Version 3.0.49 (2026-12-08)
 
 ### Screen-Off Push Notifications & Sound Reliability Fixes
