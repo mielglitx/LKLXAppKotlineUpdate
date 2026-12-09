@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.52 (2026-12-09)
+
+### Closing Message Receipt Guard & Catering Reliability Fixes
+* **No Closing Message Without a Receipt:** Riders can still mark a customer **Done** without a receipt, but the automatic *"Thank you / please rate us"* closing message is now only sent when a valid receipt exists for that rider's current delivery (never sent for un-receipted orders, inquiries, or Admin overrides, and never triggered by another rider's receipt).
+* **Safer Customer Catering & Duplicate-Claim Warning:** Tapping **Cater** now confirms the customer's exact name, keeps the screen locked on the claimed customer during background refreshes so it never switches to another customer, and warns if the customer was already marked Done within the last 10 minutes with no new message.
+* **Protected Receipts When Voiding:** Voiding a customer under one rider now only removes receipts created by that rider for the current delivery, so another rider's completed receipt for the same customer is never deleted.
+* **Automatic Receipt Save Retries & Cleaner Done Status:** Receipts now retry saving automatically up to 3 times if there is a brief connection drop (with a clear alert if saving still fails), and chats are saved to the **Done** folder before sending the closing message so finished deliveries stay cleanly in Done.
+
 ## Version 3.0.51 (2026-12-08)
 
 ### Automatic Penalty Deductions & Full Rider Credit History
