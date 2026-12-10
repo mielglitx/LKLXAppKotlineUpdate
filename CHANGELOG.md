@@ -1,5 +1,15 @@
 # Lokalex App Release Notes
 
+## Version 3.0.53 (2026-12-10)
+
+### Reliable #1 Lineup Alerts, Screen-Off Keep-Awake, Queue Fairness & Menu Sync
+* **Reliable #1 in Line Alerts (Standby & Pill Mode):** `#1 in Line` notifications and chimes now fire reliably even when the app is minimized, in Pill Mode, or right when a cooldown timer finishes.
+* **Keep Awake While On Duty (Screen-Off Alerts):** Added a **⚡ Keep Awake While On Duty** switch inside **Message Chimes & Ringtones** (turned ON by default) so live customer chats and `#1 in Line` alerts arrive immediately even with the screen off — and automatically sleeps to save battery when you go on **Break** or **End Shift**.
+* **Fair Queue Lineup & Multibooking Protection:** Riders can no longer take customers out of turn ahead of the `#1` available rider or multibook a second customer while another rider is waiting in the Available queue.
+* **No More Accidental Breaks While Catering:** The **Break** button is now locked while actively catering a customer, and taking a break now asks you to pick a duration and tap **Start Break** so a stray tap won't accidentally put you on break mid-order.
+* **Up-to-Date Store Menus in Chat:** Opening the **Store Menu** shortcut inside chat now refreshes directly from the Store Directory (with a **Refresh** button and page count badge) so every saved store menu item appears right away.
+* **Accurate Release Notes & Customer Web Hub Chat:** App Release Notes now always pull and show the latest changelog cleanly for every new update, and riders can chat live with customers placing orders from the Customer Web Hub.
+
 ## Version 3.0.52 (2026-12-09)
 
 ### Closing Message Receipt Guard & Catering Reliability Fixes
