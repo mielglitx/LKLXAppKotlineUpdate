@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.55 (2026-12-12)
+
+### Step-by-Step Philippines Address Sign-Up, Cleaner Checkout & Owner-Listed Store Catalogs
+* **Step-by-Step Philippines Location Picker on Customer Sign Up:** New customers now choose their address step by step — starting from **Region**, then **Province / Metro District**, **City / Municipality**, and **Barangay** — with instant search covering all 17 regions, 1,647 cities/municipalities, and 42,042 barangays in the Philippines offline.
+* **Simpler Customer Checkout & Profile:** Removed the Barangay dropdown from Customer **Manual List**, **Cart Checkout**, and **Customer Profile** so customers only enter their Delivery Address and payment mode when ordering.
+* **Registered Store Accounts & Owner-Listed Items Only:** Removed scanned store menu photo galleries and menu-page badges from the Customer app so the **Stores** tab shows only active registered store accounts with items listed by the store owner, organized by owner categories with clear size (`From ₱XX`) and add-on pricing. (Rider **Chat → Menu** stays unchanged.)
+
 ## Version 3.0.54 (2026-12-11)
 
 ### Customer App & Sign-Up, GCash Auto Credit Top-Up, Low-Credit Queue Protection & Full Store Menu Sync
