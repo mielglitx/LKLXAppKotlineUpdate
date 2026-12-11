@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.56 (2026-12-12)
+
+### Email & Mobile Number Login Strictly Routes to Customer Accounts
+* **Customer Login by Email or Mobile Number:** Signing in using an email address or Philippine mobile number (`09XXXXXXXXX` or `+639XXXXXXXXX`) now always logs you directly into your **Customer** account instead of accidentally opening a Rider or Store account.
+* **Clear Rider & Store Sign-In Separation:** Riders and Store owners continue signing in smoothly using their Rider ID, name, or Store username with zero mix-ups when sharing a mobile number with a customer account.
+
 ## Version 3.0.55 (2026-12-12)
 
 ### Step-by-Step Philippines Address Sign-Up, Cleaner Checkout & Owner-Listed Store Catalogs
