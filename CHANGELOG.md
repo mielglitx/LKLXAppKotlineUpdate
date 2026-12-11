@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.54 (2026-12-11)
+
+### Customer App & Sign-Up, GCash Auto Credit Top-Up, Low-Credit Queue Protection & Full Store Menu Sync
+* **Unified Login & Customer-Only Sign Up:** Customers, riders, and stores now sign in from one unified login screen, with a **Create Customer Account** sign-up page exclusively for customers (rider registration is no longer shown).
+* **Built-In Native Customer App:** Customers signing into the app now get the full Lokalex ordering experience directly inside Android — browse partner stores by category (`Food`, `Apparels`, `Gadgets`, `Bills`, `Cash In/Out`), swipe featured store banners, add items with flavors/add-ons, submit multi-store **Manual Lists**, and chat live with their assigned rider under **Orders**.
+* **GCash Auto Credit Top-Up & Low-Credit Auto-Pause:** Riders can now top up their credit wallet anytime via GCash inside **My Credit Wallet** with automatic crediting once paid (the 2.5% GCash fee is deducted from the loaded amount with a live preview beforehand). When credit-based catering is turned on, riders who drop below the minimum credit balance automatically pause to **Break** after finishing their active delivery so they never block the `#1` lineup, and Admins can save PayMongo keys and auto-configure the webhook in **Rider Credits** settings.
+* **Complete Store Menus in Chat & Visible Add Menu Button:** Fixed the **Store Menus** popup header inside chat so the **+ Add / Edit Store Menus** button is always clearly visible, and synced all saved store menus from the menu gallery index so every store with a saved menu shows up in **Chat → Menu**.
+
 ## Version 3.0.53 (2026-12-10)
 
 ### Reliable #1 Lineup Alerts, Screen-Off Keep-Awake, Queue Fairness & Menu Sync
