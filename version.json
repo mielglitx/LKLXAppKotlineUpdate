@@ -1,465 +1,473 @@
 {
-    "version": "3.0.56",
-    "versionName": "3.0.56",
-    "versionCode": 356,
-    "nativeVersion": "3.0.56",
-    "url": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.56.apk",
-    "fallbackUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release.apk",
-    "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.56.apk",
-    "checksum": "da550dfbe84f7c4c2d30a6082ede2d96bb4fa99b58e399203a5c1ccbed34dcc4",
-    "updatedAt": "2026-12-11T23:46:30.000Z",
-    "notes": "Lokalex Native v3.0.56 (Build 356): Signing in with an email address or mobile number now always logs you in as a Customer (never switching into a Rider or Store account), while Riders and Stores continue signing in with their Rider ID, name, or store username.",
-    "isApkUpdate": true,
-    "isApkOnly": true,
-    "forceApk": true,
-    "releases": [
-        {
-            "versionName": "3.0.56",
-            "versionCode": 356,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.56.apk",
-            "releaseDate": "2026-12-12",
-            "headline": "Email & Mobile Number Login Strictly Routes to Customer Accounts",
-            "notes": "Signing in using an email address or Philippine mobile number (09XXXXXXXXX or +639XXXXXXXXX) now always logs you directly into your Customer account instead of accidentally opening a Rider or Store account, while Riders and Stores continue signing in with their Rider ID, name, or Store username."
-        },
-        {
-            "versionName": "3.0.55",
-            "versionCode": 355,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.55.apk",
-            "releaseDate": "2026-12-12",
-            "headline": "Step-by-Step Philippines Address Sign-Up, Cleaner Checkout & Owner-Listed Store Catalogs",
-            "notes": "Replaced the old barangay dropdown on Customer Sign Up with a step-by-step searchable Philippines location picker covering Region, Province/District, City/Municipality, and Barangay across all 17 regions and 42,042 barangays offline. Removed the barangay dropdown from Customer Manual List, Cart Checkout, and Customer Profile so ordering is faster. Also removed scanned menu photo galleries and menu-page badges from Customer Stores so customers only see active registered store accounts and items listed by the store owner, grouped by category with clear size and add-on pricing (while keeping Rider Chat > Menu unchanged)."
-        },
-        {
-            "versionName": "3.0.54",
-            "versionCode": 354,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.54.apk",
-            "releaseDate": "2026-12-11",
-            "headline": "Customer App & Sign-Up, GCash Auto Credit Top-Up, Low-Credit Queue Protection & Full Store Menu Sync",
-            "notes": "Customers, riders, and stores now sign in from one unified login screen with a Create Customer Account sign-up page exclusively for customers (rider signup removed). Customers get a built-in native ordering experience inside Android with category tabs, featured store banners, add-ons cart, Manual List, and live Rider Chat under Orders. Riders can now top up credits via GCash in My Credit Wallet with automatic crediting (2.5% fee deducted from top-up), riders low on credits automatically pause to Break after finishing active orders so they never block the #1 lineup, and Admins can manage PayMongo keys in Rider Credits settings. Also fixed the Store Menus header in chat so + Add / Edit Store Menus is always visible and synced all saved store menus into Chat → Menu."
-        },
-        {
-            "versionName": "3.0.53",
-            "versionCode": 353,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.53.apk",
-            "releaseDate": "2026-12-10",
-            "headline": "Reliable #1 Lineup Alerts, Keep-Awake On Duty, Queue Fairness & Menu Sync",
-            "notes": "#1 in Line alerts now fire reliably on standby, in Pill Mode, and right when cooldown timers finish. Added a Keep Awake While On Duty switch inside Message Chimes & Ringtones (ON by default) so live chats and #1 lineup alerts arrive right away even with the screen off while still sleeping on Break or End Shift. Also blocks out-of-turn catering and multibooking while riders are waiting in queue, locks Break while catering with a Start Break confirmation, refreshes Store Menus live inside chat, fixes Release Notes syncing, and supports live chat with Customer Web Hub orders."
-        },
-        {
-            "versionName": "3.0.52",
-            "versionCode": 352,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.52.apk",
-            "releaseDate": "2026-12-09",
-            "headline": "Closing Message Receipt Guard & Catering Reliability Fixes",
-            "notes": "Riders can still mark a customer Done without a receipt, but the automatic \"Thank you / please rate us\" closing message now only sends when a valid receipt exists for that rider's current delivery (never triggered for un-receipted orders, inquiries, Admin overrides, or another rider's receipt). Tapping Cater now confirms the customer's exact name, keeps the screen locked on the claimed customer during refreshes, and warns if the customer was already marked Done within the last 10 minutes with no new message; voiding under one rider no longer deletes another rider's receipt; and receipts automatically retry saving up to 3 times if the connection drops."
-        },
-        {
-            "versionName": "3.0.51",
-            "versionCode": 351,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.51.apk",
-            "releaseDate": "2026-12-08",
-            "headline": "Automatic Penalty Deductions & Full Rider Credit History",
-            "notes": "All rider penalties (fixed, multi-day split or daily, live percentage, manual commission penalties, and early-out penalties) now automatically deduct from each rider's credit wallet without double-charging — even while the catering block switch is turned OFF — and refund automatically if removed. Riders can now track every credit top-up, delivery fee, penalty deduction, and refund in a full-screen My Credit Wallet view (accessible right from the Commission screen or Menu) with date grouping, category filters, quick totals, and exact Philippine dates and times."
-        },
-        {
-            "versionName": "3.0.50",
-            "versionCode": 350,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.50.apk",
-            "releaseDate": "2026-12-08",
-            "headline": "Multi-Day Penalties & Prepaid Rider Credit Wallet",
-            "notes": "Admins can now split a total penalty across multiple catered days or set a fixed daily penalty (₱ or %) across actual working days (skipping days off and absences); permanently Remove penalties instead of waiving (stop remaining days only or remove completely with wallet refund); and use the new Rider Credits manager with a two-level safety threshold (Low Credit Warning + Hard Block minimum balance) that auto-deducts company fees and active penalties while letting riders view their balance anytime in My Credit Wallet."
-        },
-        {
-            "versionName": "3.0.49",
-            "versionCode": 349,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.49.apk",
-            "releaseDate": "2026-12-08",
-            "headline": "Screen-Off Push Notifications & Sound Reliability Fixes",
-            "notes": "Fixed FCM push registration & rider session key mismatch (riderId/riderName vs rider_id/rider_name) with automatic FCM sync on login and deactivation on logout; added a bounded PARTIAL_WAKE_LOCK during custom chime playback and routed background/screen-off Default Notification Sound alerts (including Advance Order, Catch Customer SOS, and #1 in Line) plus default FCM manifest channel to sound-enabled lokalex_alerts_channel; and added PowerManager.isInteractive + KeyguardManager.isKeyguardLocked screen-off foreground detection."
-        },
-        {
-            "versionName": "3.0.48",
-            "versionCode": 348,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.48.apk",
-            "releaseDate": "2026-12-07",
-            "headline": "Quick Clock-In & Cater, GCash QR Auto-Crop, Rider Contact & Password Setup Fixes",
-            "notes": "Added Quick Clock-In / End Break & Cater confirmation flow (sets status to Available first, checks schedule & fair queue for non-admins while Admins bypass); added ML Kit QR detection + tight square auto-crop for GCash screenshots (upcoming & on-load); removed hardcoded 09128690972 phone fallback; and added confirmed Create Your Password setup for new and password-reset rider logins plus optional Admin password controls."
-        },
-        {
-            "versionName": "3.0.47",
-            "versionCode": 347,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.47.apk",
-            "releaseDate": "2026-12-07",
-            "headline": "Accessible In-App Downgrade, Live Version Catalog & Guided 2-Step Downgrade",
-            "notes": "Renamed Check App Update to App Updates & Versions and ensured the Version Selector dialog always opens even when already on the latest build; parsed live releases[] from version.json (including v3.0.46, v3.0.45, v3.0.44, v3.0.43) with exact verified apkUrls; and added a guided 2-step downgrade flow (Save to public Downloads via MediaStore.Downloads / DIRECTORY_DOWNLOADS or Browser Download, followed by Launch Uninstall Prompt)."
-        },
-        {
-            "versionName": "3.0.46",
-            "versionCode": 346,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.46.apk",
-            "releaseDate": "2026-12-07",
-            "headline": "Reworked Rider Penalty System & Customer Google Maps Link Fix",
-            "notes": "Reworked penalties so queued sanctions automatically activate when a rider logs in and starts catering (multiple pending penalties activate together), support Fixed (₱) or live whole-shift Percentage (%) deductions, apply immediately if already catering today with an optional 'Defer to next shift instead' toggle, and display in both the new full-screen Per-Rider Penalties Manager (Commission screen & Admin Menu) and inline on Rider Commission Cards and reports via Realtime commission_penalties sync. Also fixed customer directory Google Maps link drops and blank overwrites with legacy fallback extraction."
-        },
-        {
-            "versionName": "3.0.45",
-            "versionCode": 345,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.45.apk",
-            "releaseDate": "2026-12-06",
-            "headline": "Instant Order Lineup Badges & Real-Time Sync Fix",
-            "notes": "Wrapped lineup ranking in derivedStateOf for instant recalculation, added optimistic tap updates with rollback and skipped redundant 500-chat refreshes, fixed Realtime merge order + serverUpdatedAtMs tie-breaking so older cached rows never overwrite live lineup updates, and prevented already-read lineup events from being suppressed as read-receipt-only echoes."
-        },
-        {
-            "versionName": "3.0.44",
-            "versionCode": 344,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.44.apk",
-            "releaseDate": "2026-12-06",
-            "headline": "Customer Order Lineup Badges & Individual Multi-Booking Limits",
-            "notes": "Any logged-in rider can 1-tap toggle waiting Inbox customers in the Order Lineup from the expanded thread card or conversation menu, automatically assigning FIFO #1/#2/#3 badges that float to the top of Inbox and auto-clear on cater/done/cancel/ban; reworked Active Bookings Limit (Max Orders) with per-rider Fixed, Auto, Unlimited, and General overrides that stay capped individually even when General Limit is OFF."
-        },
-        {
-            "versionName": "3.0.43",
-            "versionCode": 343,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.43.apk",
-            "releaseDate": "2026-12-06",
-            "headline": "Prevented Doubled Receipts on Edited Active Orders",
-            "notes": "Updated CartReceiptModelsAndRenderer, CartReceiptScreen, ReceiptAndCommissionRepository, and Receipt.deduplicateReceipts so editing or regenerating a receipt for the same uncompleted/active catering session (startedAtMs) always overwrites and deduplicates into one canonical record instead of creating a duplicate after 15m/10m."
-        },
-        {
-            "versionName": "3.0.42",
-            "versionCode": 341,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.41.apk",
-            "releaseDate": "2026-12-05",
-            "headline": "Faster Startup Chat Loading, Lag-Free Typing & Live Customer Portals",
-            "notes": "Starts fetching customer chats immediately in parallel on app open (without saving a local inbox snapshot) and eliminates duplicate startup downloads; eliminates typing lag by isolating rider typing state, 5s header data-usage & 15s alarm timers, moving SQLite room reads off Main thread, switching room-open catch-up to lightweight delta sync, debouncing customer search, and capping composer height (maxLines=5); updates login label to Apply as a Lokalex Rider; and launches https://hub.lokalexdeliver.com and https://menu.lokalexdeliver.com."
-        },
-        {
-            "versionName": "3.0.40",
-            "versionCode": 340,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.40.apk",
-            "releaseDate": "2026-12-05",
-            "headline": "Live Customer Map Sharing Portal (map.lokalexdeliver.com) & Real-Time GPS Tracking",
-            "notes": "Replaced dead lokalex.ph links with live https://map.lokalexdeliver.com/pin/<id> and /track/<sessionId> pages backed by Supabase via Cloudflare Worker lokalex-customer-map. Fixed Map Calc database sync (removed nonexistent created_at column), removed fake #104/#103 placeholders, saved Share Location pin requests cleanly to Supabase, added 1-tap Open Maps / Copy Pin actions, and enabled live 8-second rider GPS broadcasting in Live GPS Session."
-        },
-        {
-            "versionName": "3.0.39",
-            "versionCode": 339,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.39.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "Logical Multi-Camera 0.6x Physical Routing & System Ultrawide Fallback",
-            "notes": "Probes CameraInfo.physicalCameraInfos, Camera2CameraInfo.cameraCharacteristicsMap, and CameraManager IDs and binds sub-sensors directly via Camera2Interop.Extender.setPhysicalCameraId() when tapping 0.6x or pinching out below 1x, observes ZoomState live after startup, and adds a one-tap Sys 0.6x button on OEM HALs that hide 0.6x from third-party apps."
-        },
-        {
-            "versionName": "3.0.38",
-            "versionCode": 338,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.38.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "Camera Viewport Clipping Fix & Pinch-to-Zoom 0.6x Lens Switch",
-            "notes": "Fixed camera preview overflowing behind Top/Bottom/Left/Right controls in Portrait and Landscape via clipToBounds + clipToOutline/ViewOutlineProvider.BOUNDS + zIndex(1f) opaque rails and 152dp landscape left rail width, added pinch-to-zoom on the viewfinder with automatic 0.6x ultrawide switching when zooming away below 1x, and expanded ultrawide detection across physicalCameraInfos and FoV ratio."
-        },
-        {
-            "versionName": "3.0.37",
-            "versionCode": 337,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.37.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "Rider Weekly Attendance Schedules, Adaptive Landscape Camera, 0.6x Lens & Screen Bounds Fix",
-            "notes": "Added manual 7-day M-Su Rider Weekly Attendance Schedules (Menu -> Attendance Schedule) with Realtime sync, Allow Today midnight-expiring overrides, and full anti-loophole enforcement on Time In, Manual Catering, Chat Catering & Catch Customer. Fixed screen-bounds clipping across Photo Editor & fullscreen dialogs via FullscreenEdgeToEdgeDialog + safeDrawing insets, upgraded LiveCameraCaptureDialog to true hysteresis-debounced Portrait/Landscape layouts + Lock Orientation, and added Camera2 physical rear lens detection for 0.6x/1x switching while defaulting to 1x."
-        },
-        {
-            "versionName": "3.0.36",
-            "versionCode": 336,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.36.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "Ghost Chat & Receipt QR Fixes, Bundled Photos, Camera Upgrade & Media Editors",
-            "notes": "Fixed ghost Customer inbox chats (blocked non-Messenger/manual IDs from creating ghost rows and cleaned up legacy test rows), removed fake invalid receipt QR fallback (receipts now show real uploaded GCash QRs or clean text-only GCash details), fixed bundled photo sending on Android + deployed Cloudflare Worker dry-firefly-ee76 (image multipart relay fallback, 24h MESSAGE_TAG retry, synchronous midIndex writes), overhauled Camera Modal (fixed cut-off shutter button on Android 15, added smooth portrait/landscape orientation with Lock Orientation toggle, added 0.6x/1x ultrawide toggle with 1:1 ViewPort capture), and added Video file picker, Store Directory menu photo Edit & Save, and direct Send to Customer from Chat photo editing."
-        },
-        {
-            "versionName": "3.0.35",
-            "versionCode": 335,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.35.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "Live Chat View Stuttering, Typing & Scrolling Performance Fix",
-            "notes": "Fixed Live Chat view stuttering and lag while viewing, typing, replying, sending, and scrolling — stopped 3 simultaneous AnimatedRefreshIconButtons from running 60–120 FPS infinite transitions while idle, switched refresh and typing animations to GPU graphicsLayer, isolated composer inputTextState into a leaf composable so typing never recomposes ChatFeedScreen or message bubbles, moved Send/React SQLite saves off the Main thread, scoped roomMessagesFlow to the active room only, replaced O(M*N) reply quote scans with an O(1) lookup map, gated closed bubble DropdownMenus, and switched chat timestamps to DateTimeFormatter."
-        },
-        {
-            "versionName": "3.0.34",
-            "versionCode": 334,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.34.apk",
-            "releaseDate": "2026-12-04",
-            "headline": "App Performance, Smooth Scrolling & Responsiveness Optimization",
-            "notes": "Major app performance, smooth scrolling, and responsiveness update — debounced DataUsageTracker disk saves to 30s on Dispatchers.IO, moved startup hydration and WebSocket event handling off the Main/reader threads, throttled SQLite cache purges on reads, skipped unchanged roster/login disk rewrites, respected healthy Realtime connections during polling, removed MainScreen's 1s full-app recomposition ticker, memoized Rotations/Chat/Commission lists & counts, cached ROTW/Day-Off border drawings, debounced Smart Cart draft saves, and moved photo decoding/compression off the Main thread."
-        },
-        {
-            "versionName": "3.0.33",
-            "versionCode": 333,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.33.apk",
-            "releaseDate": "2026-12-03",
-            "headline": "Smart Cart Receipt Database Logging Fix (Save Image & Repeat Orders)",
-            "notes": "Fixed Smart Cart receipts not saving to Supabase when using Save Image or when generating repeat/edited orders for the same customer (Save Image now logs non-sample receipts to Supabase, added receipt content signature checks so changed items/fees are never skipped, and added a 15-minute edit reuse window so repeat orders >15 minutes later create a new receipt record instead of overwriting or skipping)."
-        },
-        {
-            "versionName": "3.0.32",
-            "versionCode": 332,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.32.apk",
-            "releaseDate": "2026-12-03",
-            "headline": "Per-Hub Isolated Rates Directory & Live Chat False-Failed Send Fix",
-            "notes": "Added per-hub isolated Rates/Barangays directory buckets (Camiling keeps legacy barangays, new hubs use barangays_<slug>, Customers and Stores remain shared) with independent per-device Main Hub selection for all users, and fixed live chat messages falsely showing as sending failed when delivered (30s Worker read timeout, automatic Meta echo healing in ChatMeta, and echo recovery before stamping failed)."
-        },
-        {
-            "versionName": "3.0.31",
-            "versionCode": 331,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.31.apk",
-            "releaseDate": "2026-12-03",
-            "headline": "Chat Scroll Position Fix When Loading Past Messages",
-            "notes": "Fixed chat scroll jumping back to the latest message after loading past messages when scrolling up (removed unconditional displayMessages.size auto-scroll override in ChatConversationPane and keyed near-bottom auto-scroll strictly on the latest message ID)."
-        },
-        {
-            "versionName": "3.0.30",
-            "versionCode": 330,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.30.apk",
-            "releaseDate": "2026-12-03",
-            "headline": "Catering Exit Confirmation Modal & Catch Notification Auto-Cancel",
-            "notes": "Added Catering exit confirmation modal for Available, Break, and End Shift (listing receipted customers to mark Done + send auto-end message and unreceipted/unserved customers to mark Cancelled if the rider proceeds), and fixed lingering Catch Customer notifications & in-app SOS banners via stable per-customer notification IDs, Realtime/delta auto-cancel, and removing sticky OR merges."
-        },
-        {
-            "versionName": "3.0.29",
-            "versionCode": 329,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.29.apk",
-            "releaseDate": "2026-12-02",
-            "headline": "Historical Commission Preservation & Unblocked FIFO/Auto-Booking Chat Replies",
-            "notes": "Preserved historical commission rates when Commission/ROTW/Part-Timer settings change via effective-timestamp settings history and per-receipt locked rate snapshots (new settings apply strictly to new orders saved after the change), and unblocked riders from replying in chat under FIFO + Automatic Max Booking (including roster-aware own-chat detection and ignoring stale roster customer names when Available)."
-        },
-        {
-            "versionName": "3.0.28",
-            "versionCode": 328,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.28.apk",
-            "releaseDate": "2026-12-02",
-            "headline": "Cross-Folder Chat Search, Startup Directory Delta Sync & Max Orders Fixes",
-            "notes": "Fixed missing chat cards (updated_at drift fix + 7 drifted rows backfilled) with cross-folder and remote Supabase search, added startup-only deletion-aware delta auto-sync for customers, rates, and stores metadata (zero menu image downloads), and fixed Max Orders (Realtime bookingLimits sync, roster+cache active counting, P0-start & tied dynamic tiers, TL non-exemption, UI reactivity, and 1..20 dialog clamping)."
-        },
-        {
-            "versionName": "3.0.27",
-            "versionCode": 327,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.27.apk",
-            "releaseDate": "2026-12-01",
-            "headline": "Video Attachment Fix & Bundled Store Menu Sending",
-            "notes": "Fixed video sending end-to-end (added video/audio/file attachment support with multipart fallback in Cloudflare Worker /api/send-reply, enforced 25MB limit, stopped storing inline base64 videos in customer_chats, and configured SD video capture) and updated store menu sending to deliver all pages as a single grouped album bundle via imageUrls batch dispatch."
-        },
-        {
-            "versionName": "3.0.26",
-            "versionCode": 326,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.26.apk",
-            "releaseDate": "2026-12-01",
-            "headline": "Live Receipt/Commission Sync & Stale Shift Interval OT Fix",
-            "notes": "Added Realtime receipts sync (applyRealtimeReceiptRecord) and refreshReceipts() triggers on Rotations, Main resume, Catered, and Commission so live gross totals and Lowest Gross queue ordering stay in sync across devices; added strict Manila-day shift interval filtering (filterShiftIntervalsForManilaDate) so stale prior-day dutySessions never falsely trigger Overtime; and repaired Mark Sanqui's 2026-12-01 login and receipt."
-        },
-        {
-            "versionName": "3.0.25",
-            "versionCode": 325,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.25.apk",
-            "releaseDate": "2026-12-01",
-            "headline": "Rider Role Change Persistence Fix (TL -> Rider Revert Fix)",
-            "notes": "Fixed TL -> Rider role changes reverting in refreshRoster(), consolidated updateRiderRole() and updateRiderAccount() to sync riders, roster, isTL, tlPermissions, settings.userTypes, and cachedRiderProfiles together with forced refresh, added Realtime role sync in applyRealtimeRosterUpdate(), and updated Mark Sanqui and Hero Dinong to rider in Supabase."
-        },
-        {
-            "versionName": "3.0.24",
-            "versionCode": 324,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.24.apk",
-            "releaseDate": "2026-11-30",
-            "headline": "ROTW Live Sync, Refresh & Manual Override Lifecycle Fix",
-            "notes": "Added Realtime and lightweight refreshCoreSettings() sync for commission/ROTW updates across Rotations, Commission, and Main resume, persisted settings saves directly to disk cache, normalized ROTW Manual Override clearing with immediate automatic re-evaluation, and protected open Commission Rules dialogs from wiping manual override edits."
-        },
-        {
-            "versionName": "3.0.23",
-            "versionCode": 323,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.23.apk",
-            "releaseDate": "2026-11-30",
-            "headline": "Commission Card Spacing Fix & Calendar Date Picker",
-            "notes": "Fixed excessive vertical blank space inside Commission Rules & Penalties using a wrapping FlowRow layout, removed the clipped header badge, and replaced all typed MM/DD/YYYY Commission date inputs with native Android calendar DatePickerDialog selectors."
-        },
-        {
-            "versionName": "3.0.22",
-            "versionCode": 322,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.22.apk",
-            "releaseDate": "2026-11-30",
-            "headline": "Strict 8-Hour Net Duty Overtime Commission & Split-Shift Fix",
-            "notes": "Replaced the hardcoded 5:00 PM overtime heuristic with strict 8-hour (480m) net duty evaluation (Available + Catering, excluding Break and End/offline gaps) checked at each order's startTime, fixed same-day split-shift re-login and clock-out wipes on logins/workedMinutes with shiftHistory archiving, added Admin isManualOvertimeOverride support, and repaired live 2026-11-29 records."
-        },
-        {
-            "versionName": "3.0.21",
-            "versionCode": 321,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.21.apk",
-            "releaseDate": "2026-11-29",
-            "headline": "ROTW Sunday Rollover, Recalculate Sync & Performance Alignment Fix",
-            "notes": "Fixed ROTW Sunday rollover window and week key so Sunday evaluates the completed Mon-Sat period matching Performance Tracker, made Admin ROTW Recalculate honor live dialog eligibility and Manual Override toggles, auto-cleared stale manual overrides on week rollovers, and paginated performance history queries beyond 500 rows."
-        },
-        {
-            "versionName": "3.0.20",
-            "versionCode": 320,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.20.apk",
-            "releaseDate": "2026-11-28",
-            "headline": "Part Timer Account Type, Fixed Commission & Day-Off Persistence Fix",
-            "notes": "Added the Part Timer account type (fixed commission base configured in Admin Part-Timer Settings, excluded from all commission discounts and Performance Tracker / ROTW monitoring), and fixed Admin rider day-off changes/clears so stale or duplicate rider_dayoffs rows are cleaned up and Realtime updates propagate clears cleanly."
-        },
-        {
-            "versionName": "3.0.19",
-            "versionCode": 319,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.19.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Daily Break Reset, Stale Break Cleanup & Custom Presets Sync Fix",
-            "notes": "Fixed daily break allowance reset across days (clock-in End -> Available no longer overwrites 0 resets with prior-day totals, stale breakDate records clear automatically, and Realtime updates honor explicit 0 resets), fixed settings delta sync skipping breakPeriods rows missing updatedAt so Morning/Afternoon/Lunch Break presets sync to all users, fixed equal-duration preset ID collisions, and added Admin Break Settings validation + auto-commit on save."
-        },
-        {
-            "versionName": "3.0.18",
-            "versionCode": 318,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.18.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Store Menu Image Display, Sending & Deduplication Fix",
-            "notes": "Fixed store menu image display, sending, and deduplication across Directory, Manage Store Menus, and Fullscreen Viewer: stripped duplicate dir_stores_/dirstores prefixes and underscore slugs, filtered missing file:// URIs out of shared records so remote HTTPS menu photos always load and send cleanly, added Retry UI fallbacks and batch send toast alerts, and forced stale menu cache refresh."
-        },
-        {
-            "versionName": "3.0.17",
-            "versionCode": 317,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.17.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Sample Customer Naming Fix in Cart & Receipt Wizard",
-            "notes": "Fixed creating/naming a customer from Sample Receipt Mode in Cart & Receipt Wizard so named custom drafts persist in the active Cart tabs and dropdown selector instead of snapping back to blank Sample Receipt Mode."
-        },
-        {
-            "versionName": "3.0.16",
-            "versionCode": 316,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.16.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Break Status Persistence & Break Allowance System Fixes",
-            "notes": "Fixed missing status='Break' persistence to Supabase roster (resolving Break reverting to Available for Admins, Inspectors, TLs, and Riders), added clock-in and active-Catering guards before entering Break, cleared stale prior-day totalBreakMinutes on daily rollover and new-day clock-in, and normalized Break Settings preset parsing/writing across both duration and minutes keys."
-        },
-        {
-            "versionName": "3.0.15",
-            "versionCode": 315,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.15.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Manage Riders & Admin Settings Responsive Overlap Fix",
-            "notes": "Fixed overlapping and clipped controls in Manage (Riders) and Admin Settings modals: enabled responsive full-width sizing across all admin panels, anchored rider action buttons (Password, Edit, Delete) cleanly, wrapped credit/exempt and role/Powers/Access pills onto responsive rows, and hardened sibling admin dialogs."
-        },
-        {
-            "versionName": "3.0.14",
-            "versionCode": 314,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.14.apk",
-            "releaseDate": "2026-11-26",
-            "headline": "Adaptive UI Settings, Menu Camera Edge Detection & Background Upload, and Sync Fixes",
-            "notes": "Added Directory Store Menu Camera (Single & Multi-Shot Bulk) with automatic menu edge detection and full-camera fallback, background menu photo uploads with a non-blocking foreground progress card, Adaptive UI Settings (resolution/DPI auto-fit, 1:1 scaling fix, responsive chrome, and phone-bounded element size slider), and fixes for Worker sync timeouts and left-composition cancellation errors."
-        },
-        {
-            "versionName": "3.0.13",
-            "versionCode": 313,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.13.apk",
-            "releaseDate": "2026-11-25",
-            "headline": "End-Shift Inbox Done Fix & Live Chat Banned Folder",
-            "notes": "Fixed End-Shift users getting logged back in as Available when marking an Inbox chat Done, and added the Live Chat Banned folder with Ban Customer / Lift Ban controls (day/week/month/permanent duration, optional reason, confirmation modal, Admin/permitted TL access, and strict folder locking until unbanned)."
-        },
-        {
-            "versionName": "3.0.12",
-            "versionCode": 312,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.12.apk",
-            "releaseDate": "2026-11-25",
-            "headline": "Inbox/Done Chat Sync & Card Preview Stability Fix",
-            "notes": "Stopped chats with new customer replies from switching repeatedly between Done and Inbox, kept chat card previews on the latest message, merged duplicate customer chat records before tab filtering, and auto-reopened missed customer replies on Done threads."
-        },
-        {
-            "versionName": "3.0.11",
-            "versionCode": 311,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.11.apk",
-            "releaseDate": "2026-11-25",
-            "headline": "Inbox Done & Available Lineup Fix",
-            "notes": "Fixed Inbox chats marked Done putting users into the Available lineup with a cooldown, and prevented re-lining up users who are already in the Available lineup."
-        },
-        {
-            "versionName": "3.0.10",
-            "versionCode": 310,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.10.apk",
-            "releaseDate": "2026-11-25",
-            "headline": "Commission Fee Fix & Catering Status Sync Fix",
-            "notes": "Includes Handling, Market, Multi-stop fees and discounts properly in receipts, commissions, and daily gross (even after unlocking cart). Fixes the self-cater bug where riders stayed Available while customer chats jumped to Done and flipped back and forth."
-        },
-        {
-            "versionName": "3.0.9",
-            "versionCode": 309,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.9.apk",
-            "releaseDate": "2026-11-24",
-            "headline": "Break Time Allowance Enforcement, Catering & Done Progress Modal, Cart Receipt Checkmarks & Chat Batching",
-            "notes": "Enforces 60-min daily break allowance limits for Riders and TLs (blocking new breaks at 0 mins) with accurate elapsed tracking. Extends foreground modal to Catering, Force Catering, and Done with 3s auto-closing countdown. Adds cart receipt checkmark badges, resolves repeat same-day orders, and optimizes chat history loading."
-        },
-        {
-            "versionName": "3.0.8",
-            "versionCode": 308,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.8.apk",
-            "releaseDate": "2026-11-24",
-            "headline": "Status Confirmation Modal, Lineup Desync Fix, Daily Sync & Menu Downloader",
-            "notes": "Foreground modal with 3s auto-closing countdown confirms Available, Catering, Break, and End shifts with 3 cancelable auto-retries and signal check guidance. Fixes cross-device lineup desync and card text wrapping. Adds once-per-day directory sync and background store menu downloader."
-        },
-        {
-            "versionName": "3.0.7",
-            "versionCode": 307,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.7.apk",
-            "releaseDate": "2026-11-24",
-            "headline": "Cart Draft Key Migration, N/A Items on Receipts & Sample Receipt Mode",
-            "notes": "Cart draft key migration prevents items disappearing when thread IDs connect. N/A items are clearly marked on receipts so customers see unavailable items. Sample receipts allow testing calculations without saving to database unless named to someone."
-        },
-        {
-            "versionName": "3.0.6",
-            "versionCode": 306,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.6.apk",
-            "releaseDate": "2026-11-24",
-            "headline": "Cart Wizard Delivery Fee Guard, Queue Priority & Anti-Takeover Protection",
-            "notes": "Delivery fee guard prompts riders before generating receipts when not free delivery. Lineup queue priority protects waiting couriers, catering anti-takeover blocks sniping, and messenger reply quotes render original text."
-        },
-        {
-            "versionName": "3.0.5",
-            "versionCode": 305,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.5.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Zero-Fallback Authoritative Commission, Fast 3s/10s Roster Polling & Peer Realtime Broadcast",
-            "notes": "Authoritative commission sync without stale disk fallbacks so voided orders drop instantly. 3s Rotations / 10s other tabs adaptive ETag polling, instant cellular tower reconnection, and sub-second peer status broadcast."
-        },
-        {
-            "versionName": "3.0.4",
-            "versionCode": 304,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.4.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Hotfix: Startup Crash Fix (NPE in ChatConversationPane) & Version Downgrade/Update Manager",
-            "notes": "Resolved startup null pointer exception in ChatConversationPane and ChatFeedScreen when loading cached conversations. Added interactive version list in AppUpdateDialog allowing users to update or downgrade between released versions."
-        },
-        {
-            "versionName": "3.0.3",
-            "versionCode": 303,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.3.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Hotfix: Startup & Login Crash Resolution, Layout Constraint & Gestures Hardening",
-            "notes": "Hotfix resolving startup and user login crash. Fixed unconstrained vertical measurement in ChatThreadListPane, offloaded user interaction sync to Dispatchers.IO, added deterministic tie-breaking to sortAvailableRiders."
-        },
-        {
-            "versionName": "3.0.2",
-            "versionCode": 302,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.2.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Zero-Data Fast Reconnection, Lineup Fallback Hardening & Inbox Multi-Select",
-            "notes": "Zero-data fast user interaction reconnector with ETag 304 cache, zombie socket auto-healing, parallelized roster and login queries, and inbox long-press multi-select."
-        },
-        {
-            "versionName": "3.0.1",
-            "versionCode": 301,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.1.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Admin Void Login, Ghost Status Protection & Team Leader Commission Inclusion",
-            "notes": "Admin Void / Cancel Login option in Logins modal to permanently delete accidental shift records and reset status to End."
-        },
-        {
-            "versionName": "3.0.0",
-            "versionCode": 300,
-            "apkUrl": "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.0.apk",
-            "releaseDate": "2026-11-23",
-            "headline": "Rider of the Week (ROTW), Performance Monitoring Filter, Team Leader Commission",
-            "notes": "Rider of the Week (ROTW) weekly automation, monitored riders filter in Performance Tracker, Team Leader commission inclusion & role badges."
-        }
-    ]
+    "version":  "3.0.57",
+    "versionName":  "3.0.57",
+    "versionCode":  357,
+    "nativeVersion":  "3.0.57",
+    "url":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.57.apk",
+    "fallbackUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release.apk",
+    "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.57.apk",
+    "checksum":  "6be20a20935cc12436b006b17d7cb0a8161b6c2fc5d4dac7291eee66e2df142f",
+    "updatedAt":  "2026-12-12T13:03:18.000Z",
+    "notes":  "Lokalex Native v3.0.57 (Build 357): Riders can now mark cart items as Notes (no price, category, or status needed; printed as plain unpriced note text on receipts) and manually move cart items and notes Up/Down, while Customer Stores strictly shows active registered merchant stores and owner-listed items only.",
+    "isApkUpdate":  true,
+    "isApkOnly":  true,
+    "forceApk":  true,
+    "releases":  [
+                     {
+                         "versionName":  "3.0.57",
+                         "versionCode":  357,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.57.apk",
+                         "releaseDate":  "2026-12-12",
+                         "headline":  "Cart Notes, Manual Item Reordering \u0026 Clean Customer Store List",
+                         "notes":  "Lokalex Native v3.0.57 (Build 357): Riders can now mark cart items as Notes (no price, category, or status needed; printed as plain unpriced note text on receipts) and manually move cart items and notes Up/Down, while Customer Stores strictly shows active registered merchant stores and owner-listed items only."
+                     },
+                     {
+                         "versionName":  "3.0.56",
+                         "versionCode":  356,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.56.apk",
+                         "releaseDate":  "2026-12-12",
+                         "headline":  "Email \u0026 Mobile Number Login Strictly Routes to Customer Accounts",
+                         "notes":  "Signing in using an email address or Philippine mobile number (09XXXXXXXXX or +639XXXXXXXXX) now always logs you directly into your Customer account instead of accidentally opening a Rider or Store account, while Riders and Stores continue signing in with their Rider ID, name, or Store username."
+                     },
+                     {
+                         "versionName":  "3.0.55",
+                         "versionCode":  355,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.55.apk",
+                         "releaseDate":  "2026-12-12",
+                         "headline":  "Step-by-Step Philippines Address Sign-Up, Cleaner Checkout \u0026 Owner-Listed Store Catalogs",
+                         "notes":  "Replaced the old barangay dropdown on Customer Sign Up with a step-by-step searchable Philippines location picker covering Region, Province/District, City/Municipality, and Barangay across all 17 regions and 42,042 barangays offline. Removed the barangay dropdown from Customer Manual List, Cart Checkout, and Customer Profile so ordering is faster. Also removed scanned menu photo galleries and menu-page badges from Customer Stores so customers only see active registered store accounts and items listed by the store owner, grouped by category with clear size and add-on pricing (while keeping Rider Chat \u003e Menu unchanged)."
+                     },
+                     {
+                         "versionName":  "3.0.54",
+                         "versionCode":  354,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.54.apk",
+                         "releaseDate":  "2026-12-11",
+                         "headline":  "Customer App \u0026 Sign-Up, GCash Auto Credit Top-Up, Low-Credit Queue Protection \u0026 Full Store Menu Sync",
+                         "notes":  "Customers, riders, and stores now sign in from one unified login screen with a Create Customer Account sign-up page exclusively for customers (rider signup removed). Customers get a built-in native ordering experience inside Android with category tabs, featured store banners, add-ons cart, Manual List, and live Rider Chat under Orders. Riders can now top up credits via GCash in My Credit Wallet with automatic crediting (2.5% fee deducted from top-up), riders low on credits automatically pause to Break after finishing active orders so they never block the #1 lineup, and Admins can manage PayMongo keys in Rider Credits settings. Also fixed the Store Menus header in chat so + Add / Edit Store Menus is always visible and synced all saved store menus into Chat → Menu."
+                     },
+                     {
+                         "versionName":  "3.0.53",
+                         "versionCode":  353,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.53.apk",
+                         "releaseDate":  "2026-12-10",
+                         "headline":  "Reliable #1 Lineup Alerts, Keep-Awake On Duty, Queue Fairness \u0026 Menu Sync",
+                         "notes":  "#1 in Line alerts now fire reliably on standby, in Pill Mode, and right when cooldown timers finish. Added a Keep Awake While On Duty switch inside Message Chimes \u0026 Ringtones (ON by default) so live chats and #1 lineup alerts arrive right away even with the screen off while still sleeping on Break or End Shift. Also blocks out-of-turn catering and multibooking while riders are waiting in queue, locks Break while catering with a Start Break confirmation, refreshes Store Menus live inside chat, fixes Release Notes syncing, and supports live chat with Customer Web Hub orders."
+                     },
+                     {
+                         "versionName":  "3.0.52",
+                         "versionCode":  352,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.52.apk",
+                         "releaseDate":  "2026-12-09",
+                         "headline":  "Closing Message Receipt Guard \u0026 Catering Reliability Fixes",
+                         "notes":  "Riders can still mark a customer Done without a receipt, but the automatic \"Thank you / please rate us\" closing message now only sends when a valid receipt exists for that rider\u0027s current delivery (never triggered for un-receipted orders, inquiries, Admin overrides, or another rider\u0027s receipt). Tapping Cater now confirms the customer\u0027s exact name, keeps the screen locked on the claimed customer during refreshes, and warns if the customer was already marked Done within the last 10 minutes with no new message; voiding under one rider no longer deletes another rider\u0027s receipt; and receipts automatically retry saving up to 3 times if the connection drops."
+                     },
+                     {
+                         "versionName":  "3.0.51",
+                         "versionCode":  351,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.51.apk",
+                         "releaseDate":  "2026-12-08",
+                         "headline":  "Automatic Penalty Deductions \u0026 Full Rider Credit History",
+                         "notes":  "All rider penalties (fixed, multi-day split or daily, live percentage, manual commission penalties, and early-out penalties) now automatically deduct from each rider\u0027s credit wallet without double-charging — even while the catering block switch is turned OFF — and refund automatically if removed. Riders can now track every credit top-up, delivery fee, penalty deduction, and refund in a full-screen My Credit Wallet view (accessible right from the Commission screen or Menu) with date grouping, category filters, quick totals, and exact Philippine dates and times."
+                     },
+                     {
+                         "versionName":  "3.0.50",
+                         "versionCode":  350,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.50.apk",
+                         "releaseDate":  "2026-12-08",
+                         "headline":  "Multi-Day Penalties \u0026 Prepaid Rider Credit Wallet",
+                         "notes":  "Admins can now split a total penalty across multiple catered days or set a fixed daily penalty (₱ or %) across actual working days (skipping days off and absences); permanently Remove penalties instead of waiving (stop remaining days only or remove completely with wallet refund); and use the new Rider Credits manager with a two-level safety threshold (Low Credit Warning + Hard Block minimum balance) that auto-deducts company fees and active penalties while letting riders view their balance anytime in My Credit Wallet."
+                     },
+                     {
+                         "versionName":  "3.0.49",
+                         "versionCode":  349,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.49.apk",
+                         "releaseDate":  "2026-12-08",
+                         "headline":  "Screen-Off Push Notifications \u0026 Sound Reliability Fixes",
+                         "notes":  "Fixed FCM push registration \u0026 rider session key mismatch (riderId/riderName vs rider_id/rider_name) with automatic FCM sync on login and deactivation on logout; added a bounded PARTIAL_WAKE_LOCK during custom chime playback and routed background/screen-off Default Notification Sound alerts (including Advance Order, Catch Customer SOS, and #1 in Line) plus default FCM manifest channel to sound-enabled lokalex_alerts_channel; and added PowerManager.isInteractive + KeyguardManager.isKeyguardLocked screen-off foreground detection."
+                     },
+                     {
+                         "versionName":  "3.0.48",
+                         "versionCode":  348,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.48.apk",
+                         "releaseDate":  "2026-12-07",
+                         "headline":  "Quick Clock-In \u0026 Cater, GCash QR Auto-Crop, Rider Contact \u0026 Password Setup Fixes",
+                         "notes":  "Added Quick Clock-In / End Break \u0026 Cater confirmation flow (sets status to Available first, checks schedule \u0026 fair queue for non-admins while Admins bypass); added ML Kit QR detection + tight square auto-crop for GCash screenshots (upcoming \u0026 on-load); removed hardcoded 09128690972 phone fallback; and added confirmed Create Your Password setup for new and password-reset rider logins plus optional Admin password controls."
+                     },
+                     {
+                         "versionName":  "3.0.47",
+                         "versionCode":  347,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.47.apk",
+                         "releaseDate":  "2026-12-07",
+                         "headline":  "Accessible In-App Downgrade, Live Version Catalog \u0026 Guided 2-Step Downgrade",
+                         "notes":  "Renamed Check App Update to App Updates \u0026 Versions and ensured the Version Selector dialog always opens even when already on the latest build; parsed live releases[] from version.json (including v3.0.46, v3.0.45, v3.0.44, v3.0.43) with exact verified apkUrls; and added a guided 2-step downgrade flow (Save to public Downloads via MediaStore.Downloads / DIRECTORY_DOWNLOADS or Browser Download, followed by Launch Uninstall Prompt)."
+                     },
+                     {
+                         "versionName":  "3.0.46",
+                         "versionCode":  346,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.46.apk",
+                         "releaseDate":  "2026-12-07",
+                         "headline":  "Reworked Rider Penalty System \u0026 Customer Google Maps Link Fix",
+                         "notes":  "Reworked penalties so queued sanctions automatically activate when a rider logs in and starts catering (multiple pending penalties activate together), support Fixed (₱) or live whole-shift Percentage (%) deductions, apply immediately if already catering today with an optional \u0027Defer to next shift instead\u0027 toggle, and display in both the new full-screen Per-Rider Penalties Manager (Commission screen \u0026 Admin Menu) and inline on Rider Commission Cards and reports via Realtime commission_penalties sync. Also fixed customer directory Google Maps link drops and blank overwrites with legacy fallback extraction."
+                     },
+                     {
+                         "versionName":  "3.0.45",
+                         "versionCode":  345,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.45.apk",
+                         "releaseDate":  "2026-12-06",
+                         "headline":  "Instant Order Lineup Badges \u0026 Real-Time Sync Fix",
+                         "notes":  "Wrapped lineup ranking in derivedStateOf for instant recalculation, added optimistic tap updates with rollback and skipped redundant 500-chat refreshes, fixed Realtime merge order + serverUpdatedAtMs tie-breaking so older cached rows never overwrite live lineup updates, and prevented already-read lineup events from being suppressed as read-receipt-only echoes."
+                     },
+                     {
+                         "versionName":  "3.0.44",
+                         "versionCode":  344,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.44.apk",
+                         "releaseDate":  "2026-12-06",
+                         "headline":  "Customer Order Lineup Badges \u0026 Individual Multi-Booking Limits",
+                         "notes":  "Any logged-in rider can 1-tap toggle waiting Inbox customers in the Order Lineup from the expanded thread card or conversation menu, automatically assigning FIFO #1/#2/#3 badges that float to the top of Inbox and auto-clear on cater/done/cancel/ban; reworked Active Bookings Limit (Max Orders) with per-rider Fixed, Auto, Unlimited, and General overrides that stay capped individually even when General Limit is OFF."
+                     },
+                     {
+                         "versionName":  "3.0.43",
+                         "versionCode":  343,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.43.apk",
+                         "releaseDate":  "2026-12-06",
+                         "headline":  "Prevented Doubled Receipts on Edited Active Orders",
+                         "notes":  "Updated CartReceiptModelsAndRenderer, CartReceiptScreen, ReceiptAndCommissionRepository, and Receipt.deduplicateReceipts so editing or regenerating a receipt for the same uncompleted/active catering session (startedAtMs) always overwrites and deduplicates into one canonical record instead of creating a duplicate after 15m/10m."
+                     },
+                     {
+                         "versionName":  "3.0.42",
+                         "versionCode":  341,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.41.apk",
+                         "releaseDate":  "2026-12-05",
+                         "headline":  "Faster Startup Chat Loading, Lag-Free Typing \u0026 Live Customer Portals",
+                         "notes":  "Starts fetching customer chats immediately in parallel on app open (without saving a local inbox snapshot) and eliminates duplicate startup downloads; eliminates typing lag by isolating rider typing state, 5s header data-usage \u0026 15s alarm timers, moving SQLite room reads off Main thread, switching room-open catch-up to lightweight delta sync, debouncing customer search, and capping composer height (maxLines=5); updates login label to Apply as a Lokalex Rider; and launches https://hub.lokalexdeliver.com and https://menu.lokalexdeliver.com."
+                     },
+                     {
+                         "versionName":  "3.0.40",
+                         "versionCode":  340,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.40.apk",
+                         "releaseDate":  "2026-12-05",
+                         "headline":  "Live Customer Map Sharing Portal (map.lokalexdeliver.com) \u0026 Real-Time GPS Tracking",
+                         "notes":  "Replaced dead lokalex.ph links with live https://map.lokalexdeliver.com/pin/\u003cid\u003e and /track/\u003csessionId\u003e pages backed by Supabase via Cloudflare Worker lokalex-customer-map. Fixed Map Calc database sync (removed nonexistent created_at column), removed fake #104/#103 placeholders, saved Share Location pin requests cleanly to Supabase, added 1-tap Open Maps / Copy Pin actions, and enabled live 8-second rider GPS broadcasting in Live GPS Session."
+                     },
+                     {
+                         "versionName":  "3.0.39",
+                         "versionCode":  339,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.39.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "Logical Multi-Camera 0.6x Physical Routing \u0026 System Ultrawide Fallback",
+                         "notes":  "Probes CameraInfo.physicalCameraInfos, Camera2CameraInfo.cameraCharacteristicsMap, and CameraManager IDs and binds sub-sensors directly via Camera2Interop.Extender.setPhysicalCameraId() when tapping 0.6x or pinching out below 1x, observes ZoomState live after startup, and adds a one-tap Sys 0.6x button on OEM HALs that hide 0.6x from third-party apps."
+                     },
+                     {
+                         "versionName":  "3.0.38",
+                         "versionCode":  338,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.38.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "Camera Viewport Clipping Fix \u0026 Pinch-to-Zoom 0.6x Lens Switch",
+                         "notes":  "Fixed camera preview overflowing behind Top/Bottom/Left/Right controls in Portrait and Landscape via clipToBounds + clipToOutline/ViewOutlineProvider.BOUNDS + zIndex(1f) opaque rails and 152dp landscape left rail width, added pinch-to-zoom on the viewfinder with automatic 0.6x ultrawide switching when zooming away below 1x, and expanded ultrawide detection across physicalCameraInfos and FoV ratio."
+                     },
+                     {
+                         "versionName":  "3.0.37",
+                         "versionCode":  337,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.37.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "Rider Weekly Attendance Schedules, Adaptive Landscape Camera, 0.6x Lens \u0026 Screen Bounds Fix",
+                         "notes":  "Added manual 7-day M-Su Rider Weekly Attendance Schedules (Menu -\u003e Attendance Schedule) with Realtime sync, Allow Today midnight-expiring overrides, and full anti-loophole enforcement on Time In, Manual Catering, Chat Catering \u0026 Catch Customer. Fixed screen-bounds clipping across Photo Editor \u0026 fullscreen dialogs via FullscreenEdgeToEdgeDialog + safeDrawing insets, upgraded LiveCameraCaptureDialog to true hysteresis-debounced Portrait/Landscape layouts + Lock Orientation, and added Camera2 physical rear lens detection for 0.6x/1x switching while defaulting to 1x."
+                     },
+                     {
+                         "versionName":  "3.0.36",
+                         "versionCode":  336,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.36.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "Ghost Chat \u0026 Receipt QR Fixes, Bundled Photos, Camera Upgrade \u0026 Media Editors",
+                         "notes":  "Fixed ghost Customer inbox chats (blocked non-Messenger/manual IDs from creating ghost rows and cleaned up legacy test rows), removed fake invalid receipt QR fallback (receipts now show real uploaded GCash QRs or clean text-only GCash details), fixed bundled photo sending on Android + deployed Cloudflare Worker dry-firefly-ee76 (image multipart relay fallback, 24h MESSAGE_TAG retry, synchronous midIndex writes), overhauled Camera Modal (fixed cut-off shutter button on Android 15, added smooth portrait/landscape orientation with Lock Orientation toggle, added 0.6x/1x ultrawide toggle with 1:1 ViewPort capture), and added Video file picker, Store Directory menu photo Edit \u0026 Save, and direct Send to Customer from Chat photo editing."
+                     },
+                     {
+                         "versionName":  "3.0.35",
+                         "versionCode":  335,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.35.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "Live Chat View Stuttering, Typing \u0026 Scrolling Performance Fix",
+                         "notes":  "Fixed Live Chat view stuttering and lag while viewing, typing, replying, sending, and scrolling — stopped 3 simultaneous AnimatedRefreshIconButtons from running 60–120 FPS infinite transitions while idle, switched refresh and typing animations to GPU graphicsLayer, isolated composer inputTextState into a leaf composable so typing never recomposes ChatFeedScreen or message bubbles, moved Send/React SQLite saves off the Main thread, scoped roomMessagesFlow to the active room only, replaced O(M*N) reply quote scans with an O(1) lookup map, gated closed bubble DropdownMenus, and switched chat timestamps to DateTimeFormatter."
+                     },
+                     {
+                         "versionName":  "3.0.34",
+                         "versionCode":  334,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.34.apk",
+                         "releaseDate":  "2026-12-04",
+                         "headline":  "App Performance, Smooth Scrolling \u0026 Responsiveness Optimization",
+                         "notes":  "Major app performance, smooth scrolling, and responsiveness update — debounced DataUsageTracker disk saves to 30s on Dispatchers.IO, moved startup hydration and WebSocket event handling off the Main/reader threads, throttled SQLite cache purges on reads, skipped unchanged roster/login disk rewrites, respected healthy Realtime connections during polling, removed MainScreen\u0027s 1s full-app recomposition ticker, memoized Rotations/Chat/Commission lists \u0026 counts, cached ROTW/Day-Off border drawings, debounced Smart Cart draft saves, and moved photo decoding/compression off the Main thread."
+                     },
+                     {
+                         "versionName":  "3.0.33",
+                         "versionCode":  333,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.33.apk",
+                         "releaseDate":  "2026-12-03",
+                         "headline":  "Smart Cart Receipt Database Logging Fix (Save Image \u0026 Repeat Orders)",
+                         "notes":  "Fixed Smart Cart receipts not saving to Supabase when using Save Image or when generating repeat/edited orders for the same customer (Save Image now logs non-sample receipts to Supabase, added receipt content signature checks so changed items/fees are never skipped, and added a 15-minute edit reuse window so repeat orders \u003e15 minutes later create a new receipt record instead of overwriting or skipping)."
+                     },
+                     {
+                         "versionName":  "3.0.32",
+                         "versionCode":  332,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.32.apk",
+                         "releaseDate":  "2026-12-03",
+                         "headline":  "Per-Hub Isolated Rates Directory \u0026 Live Chat False-Failed Send Fix",
+                         "notes":  "Added per-hub isolated Rates/Barangays directory buckets (Camiling keeps legacy barangays, new hubs use barangays_\u003cslug\u003e, Customers and Stores remain shared) with independent per-device Main Hub selection for all users, and fixed live chat messages falsely showing as sending failed when delivered (30s Worker read timeout, automatic Meta echo healing in ChatMeta, and echo recovery before stamping failed)."
+                     },
+                     {
+                         "versionName":  "3.0.31",
+                         "versionCode":  331,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.31.apk",
+                         "releaseDate":  "2026-12-03",
+                         "headline":  "Chat Scroll Position Fix When Loading Past Messages",
+                         "notes":  "Fixed chat scroll jumping back to the latest message after loading past messages when scrolling up (removed unconditional displayMessages.size auto-scroll override in ChatConversationPane and keyed near-bottom auto-scroll strictly on the latest message ID)."
+                     },
+                     {
+                         "versionName":  "3.0.30",
+                         "versionCode":  330,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.30.apk",
+                         "releaseDate":  "2026-12-03",
+                         "headline":  "Catering Exit Confirmation Modal \u0026 Catch Notification Auto-Cancel",
+                         "notes":  "Added Catering exit confirmation modal for Available, Break, and End Shift (listing receipted customers to mark Done + send auto-end message and unreceipted/unserved customers to mark Cancelled if the rider proceeds), and fixed lingering Catch Customer notifications \u0026 in-app SOS banners via stable per-customer notification IDs, Realtime/delta auto-cancel, and removing sticky OR merges."
+                     },
+                     {
+                         "versionName":  "3.0.29",
+                         "versionCode":  329,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.29.apk",
+                         "releaseDate":  "2026-12-02",
+                         "headline":  "Historical Commission Preservation \u0026 Unblocked FIFO/Auto-Booking Chat Replies",
+                         "notes":  "Preserved historical commission rates when Commission/ROTW/Part-Timer settings change via effective-timestamp settings history and per-receipt locked rate snapshots (new settings apply strictly to new orders saved after the change), and unblocked riders from replying in chat under FIFO + Automatic Max Booking (including roster-aware own-chat detection and ignoring stale roster customer names when Available)."
+                     },
+                     {
+                         "versionName":  "3.0.28",
+                         "versionCode":  328,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.28.apk",
+                         "releaseDate":  "2026-12-02",
+                         "headline":  "Cross-Folder Chat Search, Startup Directory Delta Sync \u0026 Max Orders Fixes",
+                         "notes":  "Fixed missing chat cards (updated_at drift fix + 7 drifted rows backfilled) with cross-folder and remote Supabase search, added startup-only deletion-aware delta auto-sync for customers, rates, and stores metadata (zero menu image downloads), and fixed Max Orders (Realtime bookingLimits sync, roster+cache active counting, P0-start \u0026 tied dynamic tiers, TL non-exemption, UI reactivity, and 1..20 dialog clamping)."
+                     },
+                     {
+                         "versionName":  "3.0.27",
+                         "versionCode":  327,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.27.apk",
+                         "releaseDate":  "2026-12-01",
+                         "headline":  "Video Attachment Fix \u0026 Bundled Store Menu Sending",
+                         "notes":  "Fixed video sending end-to-end (added video/audio/file attachment support with multipart fallback in Cloudflare Worker /api/send-reply, enforced 25MB limit, stopped storing inline base64 videos in customer_chats, and configured SD video capture) and updated store menu sending to deliver all pages as a single grouped album bundle via imageUrls batch dispatch."
+                     },
+                     {
+                         "versionName":  "3.0.26",
+                         "versionCode":  326,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.26.apk",
+                         "releaseDate":  "2026-12-01",
+                         "headline":  "Live Receipt/Commission Sync \u0026 Stale Shift Interval OT Fix",
+                         "notes":  "Added Realtime receipts sync (applyRealtimeReceiptRecord) and refreshReceipts() triggers on Rotations, Main resume, Catered, and Commission so live gross totals and Lowest Gross queue ordering stay in sync across devices; added strict Manila-day shift interval filtering (filterShiftIntervalsForManilaDate) so stale prior-day dutySessions never falsely trigger Overtime; and repaired Mark Sanqui\u0027s 2026-12-01 login and receipt."
+                     },
+                     {
+                         "versionName":  "3.0.25",
+                         "versionCode":  325,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.25.apk",
+                         "releaseDate":  "2026-12-01",
+                         "headline":  "Rider Role Change Persistence Fix (TL -\u003e Rider Revert Fix)",
+                         "notes":  "Fixed TL -\u003e Rider role changes reverting in refreshRoster(), consolidated updateRiderRole() and updateRiderAccount() to sync riders, roster, isTL, tlPermissions, settings.userTypes, and cachedRiderProfiles together with forced refresh, added Realtime role sync in applyRealtimeRosterUpdate(), and updated Mark Sanqui and Hero Dinong to rider in Supabase."
+                     },
+                     {
+                         "versionName":  "3.0.24",
+                         "versionCode":  324,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.24.apk",
+                         "releaseDate":  "2026-11-30",
+                         "headline":  "ROTW Live Sync, Refresh \u0026 Manual Override Lifecycle Fix",
+                         "notes":  "Added Realtime and lightweight refreshCoreSettings() sync for commission/ROTW updates across Rotations, Commission, and Main resume, persisted settings saves directly to disk cache, normalized ROTW Manual Override clearing with immediate automatic re-evaluation, and protected open Commission Rules dialogs from wiping manual override edits."
+                     },
+                     {
+                         "versionName":  "3.0.23",
+                         "versionCode":  323,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.23.apk",
+                         "releaseDate":  "2026-11-30",
+                         "headline":  "Commission Card Spacing Fix \u0026 Calendar Date Picker",
+                         "notes":  "Fixed excessive vertical blank space inside Commission Rules \u0026 Penalties using a wrapping FlowRow layout, removed the clipped header badge, and replaced all typed MM/DD/YYYY Commission date inputs with native Android calendar DatePickerDialog selectors."
+                     },
+                     {
+                         "versionName":  "3.0.22",
+                         "versionCode":  322,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.22.apk",
+                         "releaseDate":  "2026-11-30",
+                         "headline":  "Strict 8-Hour Net Duty Overtime Commission \u0026 Split-Shift Fix",
+                         "notes":  "Replaced the hardcoded 5:00 PM overtime heuristic with strict 8-hour (480m) net duty evaluation (Available + Catering, excluding Break and End/offline gaps) checked at each order\u0027s startTime, fixed same-day split-shift re-login and clock-out wipes on logins/workedMinutes with shiftHistory archiving, added Admin isManualOvertimeOverride support, and repaired live 2026-11-29 records."
+                     },
+                     {
+                         "versionName":  "3.0.21",
+                         "versionCode":  321,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.21.apk",
+                         "releaseDate":  "2026-11-29",
+                         "headline":  "ROTW Sunday Rollover, Recalculate Sync \u0026 Performance Alignment Fix",
+                         "notes":  "Fixed ROTW Sunday rollover window and week key so Sunday evaluates the completed Mon-Sat period matching Performance Tracker, made Admin ROTW Recalculate honor live dialog eligibility and Manual Override toggles, auto-cleared stale manual overrides on week rollovers, and paginated performance history queries beyond 500 rows."
+                     },
+                     {
+                         "versionName":  "3.0.20",
+                         "versionCode":  320,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.20.apk",
+                         "releaseDate":  "2026-11-28",
+                         "headline":  "Part Timer Account Type, Fixed Commission \u0026 Day-Off Persistence Fix",
+                         "notes":  "Added the Part Timer account type (fixed commission base configured in Admin Part-Timer Settings, excluded from all commission discounts and Performance Tracker / ROTW monitoring), and fixed Admin rider day-off changes/clears so stale or duplicate rider_dayoffs rows are cleaned up and Realtime updates propagate clears cleanly."
+                     },
+                     {
+                         "versionName":  "3.0.19",
+                         "versionCode":  319,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.19.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Daily Break Reset, Stale Break Cleanup \u0026 Custom Presets Sync Fix",
+                         "notes":  "Fixed daily break allowance reset across days (clock-in End -\u003e Available no longer overwrites 0 resets with prior-day totals, stale breakDate records clear automatically, and Realtime updates honor explicit 0 resets), fixed settings delta sync skipping breakPeriods rows missing updatedAt so Morning/Afternoon/Lunch Break presets sync to all users, fixed equal-duration preset ID collisions, and added Admin Break Settings validation + auto-commit on save."
+                     },
+                     {
+                         "versionName":  "3.0.18",
+                         "versionCode":  318,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.18.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Store Menu Image Display, Sending \u0026 Deduplication Fix",
+                         "notes":  "Fixed store menu image display, sending, and deduplication across Directory, Manage Store Menus, and Fullscreen Viewer: stripped duplicate dir_stores_/dirstores prefixes and underscore slugs, filtered missing file:// URIs out of shared records so remote HTTPS menu photos always load and send cleanly, added Retry UI fallbacks and batch send toast alerts, and forced stale menu cache refresh."
+                     },
+                     {
+                         "versionName":  "3.0.17",
+                         "versionCode":  317,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.17.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Sample Customer Naming Fix in Cart \u0026 Receipt Wizard",
+                         "notes":  "Fixed creating/naming a customer from Sample Receipt Mode in Cart \u0026 Receipt Wizard so named custom drafts persist in the active Cart tabs and dropdown selector instead of snapping back to blank Sample Receipt Mode."
+                     },
+                     {
+                         "versionName":  "3.0.16",
+                         "versionCode":  316,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.16.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Break Status Persistence \u0026 Break Allowance System Fixes",
+                         "notes":  "Fixed missing status=\u0027Break\u0027 persistence to Supabase roster (resolving Break reverting to Available for Admins, Inspectors, TLs, and Riders), added clock-in and active-Catering guards before entering Break, cleared stale prior-day totalBreakMinutes on daily rollover and new-day clock-in, and normalized Break Settings preset parsing/writing across both duration and minutes keys."
+                     },
+                     {
+                         "versionName":  "3.0.15",
+                         "versionCode":  315,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.15.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Manage Riders \u0026 Admin Settings Responsive Overlap Fix",
+                         "notes":  "Fixed overlapping and clipped controls in Manage (Riders) and Admin Settings modals: enabled responsive full-width sizing across all admin panels, anchored rider action buttons (Password, Edit, Delete) cleanly, wrapped credit/exempt and role/Powers/Access pills onto responsive rows, and hardened sibling admin dialogs."
+                     },
+                     {
+                         "versionName":  "3.0.14",
+                         "versionCode":  314,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.14.apk",
+                         "releaseDate":  "2026-11-26",
+                         "headline":  "Adaptive UI Settings, Menu Camera Edge Detection \u0026 Background Upload, and Sync Fixes",
+                         "notes":  "Added Directory Store Menu Camera (Single \u0026 Multi-Shot Bulk) with automatic menu edge detection and full-camera fallback, background menu photo uploads with a non-blocking foreground progress card, Adaptive UI Settings (resolution/DPI auto-fit, 1:1 scaling fix, responsive chrome, and phone-bounded element size slider), and fixes for Worker sync timeouts and left-composition cancellation errors."
+                     },
+                     {
+                         "versionName":  "3.0.13",
+                         "versionCode":  313,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.13.apk",
+                         "releaseDate":  "2026-11-25",
+                         "headline":  "End-Shift Inbox Done Fix \u0026 Live Chat Banned Folder",
+                         "notes":  "Fixed End-Shift users getting logged back in as Available when marking an Inbox chat Done, and added the Live Chat Banned folder with Ban Customer / Lift Ban controls (day/week/month/permanent duration, optional reason, confirmation modal, Admin/permitted TL access, and strict folder locking until unbanned)."
+                     },
+                     {
+                         "versionName":  "3.0.12",
+                         "versionCode":  312,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.12.apk",
+                         "releaseDate":  "2026-11-25",
+                         "headline":  "Inbox/Done Chat Sync \u0026 Card Preview Stability Fix",
+                         "notes":  "Stopped chats with new customer replies from switching repeatedly between Done and Inbox, kept chat card previews on the latest message, merged duplicate customer chat records before tab filtering, and auto-reopened missed customer replies on Done threads."
+                     },
+                     {
+                         "versionName":  "3.0.11",
+                         "versionCode":  311,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.11.apk",
+                         "releaseDate":  "2026-11-25",
+                         "headline":  "Inbox Done \u0026 Available Lineup Fix",
+                         "notes":  "Fixed Inbox chats marked Done putting users into the Available lineup with a cooldown, and prevented re-lining up users who are already in the Available lineup."
+                     },
+                     {
+                         "versionName":  "3.0.10",
+                         "versionCode":  310,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.10.apk",
+                         "releaseDate":  "2026-11-25",
+                         "headline":  "Commission Fee Fix \u0026 Catering Status Sync Fix",
+                         "notes":  "Includes Handling, Market, Multi-stop fees and discounts properly in receipts, commissions, and daily gross (even after unlocking cart). Fixes the self-cater bug where riders stayed Available while customer chats jumped to Done and flipped back and forth."
+                     },
+                     {
+                         "versionName":  "3.0.9",
+                         "versionCode":  309,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.9.apk",
+                         "releaseDate":  "2026-11-24",
+                         "headline":  "Break Time Allowance Enforcement, Catering \u0026 Done Progress Modal, Cart Receipt Checkmarks \u0026 Chat Batching",
+                         "notes":  "Enforces 60-min daily break allowance limits for Riders and TLs (blocking new breaks at 0 mins) with accurate elapsed tracking. Extends foreground modal to Catering, Force Catering, and Done with 3s auto-closing countdown. Adds cart receipt checkmark badges, resolves repeat same-day orders, and optimizes chat history loading."
+                     },
+                     {
+                         "versionName":  "3.0.8",
+                         "versionCode":  308,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.8.apk",
+                         "releaseDate":  "2026-11-24",
+                         "headline":  "Status Confirmation Modal, Lineup Desync Fix, Daily Sync \u0026 Menu Downloader",
+                         "notes":  "Foreground modal with 3s auto-closing countdown confirms Available, Catering, Break, and End shifts with 3 cancelable auto-retries and signal check guidance. Fixes cross-device lineup desync and card text wrapping. Adds once-per-day directory sync and background store menu downloader."
+                     },
+                     {
+                         "versionName":  "3.0.7",
+                         "versionCode":  307,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.7.apk",
+                         "releaseDate":  "2026-11-24",
+                         "headline":  "Cart Draft Key Migration, N/A Items on Receipts \u0026 Sample Receipt Mode",
+                         "notes":  "Cart draft key migration prevents items disappearing when thread IDs connect. N/A items are clearly marked on receipts so customers see unavailable items. Sample receipts allow testing calculations without saving to database unless named to someone."
+                     },
+                     {
+                         "versionName":  "3.0.6",
+                         "versionCode":  306,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.6.apk",
+                         "releaseDate":  "2026-11-24",
+                         "headline":  "Cart Wizard Delivery Fee Guard, Queue Priority \u0026 Anti-Takeover Protection",
+                         "notes":  "Delivery fee guard prompts riders before generating receipts when not free delivery. Lineup queue priority protects waiting couriers, catering anti-takeover blocks sniping, and messenger reply quotes render original text."
+                     },
+                     {
+                         "versionName":  "3.0.5",
+                         "versionCode":  305,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.5.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Zero-Fallback Authoritative Commission, Fast 3s/10s Roster Polling \u0026 Peer Realtime Broadcast",
+                         "notes":  "Authoritative commission sync without stale disk fallbacks so voided orders drop instantly. 3s Rotations / 10s other tabs adaptive ETag polling, instant cellular tower reconnection, and sub-second peer status broadcast."
+                     },
+                     {
+                         "versionName":  "3.0.4",
+                         "versionCode":  304,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.4.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Hotfix: Startup Crash Fix (NPE in ChatConversationPane) \u0026 Version Downgrade/Update Manager",
+                         "notes":  "Resolved startup null pointer exception in ChatConversationPane and ChatFeedScreen when loading cached conversations. Added interactive version list in AppUpdateDialog allowing users to update or downgrade between released versions."
+                     },
+                     {
+                         "versionName":  "3.0.3",
+                         "versionCode":  303,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.3.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Hotfix: Startup \u0026 Login Crash Resolution, Layout Constraint \u0026 Gestures Hardening",
+                         "notes":  "Hotfix resolving startup and user login crash. Fixed unconstrained vertical measurement in ChatThreadListPane, offloaded user interaction sync to Dispatchers.IO, added deterministic tie-breaking to sortAvailableRiders."
+                     },
+                     {
+                         "versionName":  "3.0.2",
+                         "versionCode":  302,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.2.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Zero-Data Fast Reconnection, Lineup Fallback Hardening \u0026 Inbox Multi-Select",
+                         "notes":  "Zero-data fast user interaction reconnector with ETag 304 cache, zombie socket auto-healing, parallelized roster and login queries, and inbox long-press multi-select."
+                     },
+                     {
+                         "versionName":  "3.0.1",
+                         "versionCode":  301,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.1.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Admin Void Login, Ghost Status Protection \u0026 Team Leader Commission Inclusion",
+                         "notes":  "Admin Void / Cancel Login option in Logins modal to permanently delete accidental shift records and reset status to End."
+                     },
+                     {
+                         "versionName":  "3.0.0",
+                         "versionCode":  300,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.0.apk",
+                         "releaseDate":  "2026-11-23",
+                         "headline":  "Rider of the Week (ROTW), Performance Monitoring Filter, Team Leader Commission",
+                         "notes":  "Rider of the Week (ROTW) weekly automation, monitored riders filter in Performance Tracker, Team Leader commission inclusion \u0026 role badges."
+                     }
+                 ]
 }

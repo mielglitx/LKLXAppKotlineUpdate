@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.57 (2026-12-12)
+
+### Cart Notes, Manual Item Reordering & Clean Customer Store List
+* **Mark as Note in Rider Cart:** Riders can now mark any cart line (or multiple selected lines at once) as a **Note** — such as store headers or special instructions. Notes do not need a price, category, or status, never affect subtotals or fees, and appear cleanly on the customer receipt as plain text lines with no price.
+* **Move Cart Items & Notes Up or Down:** Added easy Up (**▲**) and Down (**▼**) buttons on every item and note in the cart so riders can arrange the list in any order, and that exact order is saved and shown on the customer receipt.
+* **Clean Customer Store List:** Fixed Customer **Stores** to load only active registered merchant store accounts and owner-listed items directly, removing rider-only directory menu photo galleries from customer view (while keeping Rider **Chat → Menu** unchanged).
+
 ## Version 3.0.56 (2026-12-12)
 
 ### Email & Mobile Number Login Strictly Routes to Customer Accounts
