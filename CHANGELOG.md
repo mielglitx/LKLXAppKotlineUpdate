@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.59 (2026-12-13)
+
+### Interactive Live App Tours for Customers & Riders
+* **Customer Live App Tour:** Guides new customers step by step on how to browse and order from local stores, send a direct **Manual List** order to a rider, pick **Cash on Delivery** or **GCash**, and chat live with their rider inside **Orders** — plus a **Tour** button anytime to replay.
+* **Rider Live App Tour (13 Interactive Guides):** Automatically launches on first rider login (and stays available anytime inside **Menu → Live App Tour (13 Guides)**) with screen spotlights, a **Topics** quick-jump menu, and **Try Now** buttons for Account & GCash setup, Chat Folders, Chat Card actions, Catering → Receipt → Done workflow, App Updates, Top-Up Credits, Directory & Store Menu photos, Queue/Break/End Shift, Commission & Gross, Scheduled/Advance Orders, and Smart Cart & Wizard.
+
 ## Version 3.0.58 (2026-12-13)
 
 ### Header Credit Balance & Top-Up Shortcut, Cleaner Menu & Rider Version Badges
