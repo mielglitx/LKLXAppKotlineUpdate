@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.61 (2026-12-14)
+
+### Natural Tour Voice-Over, Pick-Your-Own Topics & Instant Mid-Tour Close
+* **More Natural-Sounding Voice-Over:** The Live App Tour now chooses your phone's highest-quality local natural English voice, speaks at a warmer conversational pace, and pauses naturally between sentences instead of reading in a flat robotic tone.
+* **Choose Any Single Tour Topic Anytime:** Opening **Live App Tour** now shows a clean **Topic Picker** with every topic separated (13 Rider topics and 5 Customer topics) so you can view just the topic you want — or tap **Play Full Tour** to watch the entire walkthrough automatically.
+* **Easy Close Mid-Tour From Any Screen:** Added an always-visible **Close** button in the tour bar and a floating top-right **Close Tour** pill so you can exit immediately at any step, stopping voice playback and closing all opened menus cleanly.
+
 ## Version 3.0.60 (2026-12-14)
 
 ### Voice-Over Auto-Guided Live App Tours With Live Menu Opening
