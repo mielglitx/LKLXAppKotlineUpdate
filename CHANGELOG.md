@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.60 (2026-12-14)
+
+### Voice-Over Auto-Guided Live App Tours With Live Menu Opening
+* **Clear English Voice-Over & Automatic Tour Playback:** Both the Rider and Customer Live App Tours now speak clear English instructions aloud automatically using your phone's built-in offline voice (zero extra mobile data) and advance smoothly to the next step after each explanation — with **Auto / Paused**, **Mute**, **Replay Voice**, and **Topics** jump controls anytime.
+* **Live Menus & Screens Open Automatically During the Tour:** As the tour narrates each guide, it automatically opens the real menus, dialogs, and screens being explained (**Menu Settings, Profile, GCash Setup, App Updates, Credit Wallet & Top-Up, Directories, Store Menus, Commission, Advance Orders, and Smart Cart** for riders; **Partner Store Menus, Cart Checkout, Manual List Payment, Orders Chat, and Profile** for customers) with highlighted rows and a floating narrated dock that never covers what is open.
+
 ## Version 3.0.59 (2026-12-13)
 
 ### Interactive Live App Tours for Customers & Riders
