@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.58 (2026-12-13)
+
+### Header Credit Balance & Top-Up Shortcut, Cleaner Menu & Rider Version Badges
+* **Credit Balance & `+` Top-Up Shortcut in Top Bar:** Replaced the top-right header controls with `[+] [₱XX.XX | ↻]`. Tap your live credit balance anytime to open **My Credit Wallet**, tap the green **`+`** button to jump straight to **GCash Top-Up** (or Wallet when disabled), and tap **↻ Refresh** to update chats, roster, and your latest credits all together.
+* **Data Counter & Light/Dark Theme Switcher Moved Inside Menu:** Moved the live mobile data usage counter (`📶 X.XX MB`) and the **☀️ / 🌙** Light & Dark theme toggle out of the top bar and placed them neatly inside the **Menu** right next to your name.
+* **Low-Data Rider App Version Badges:** Admins and team leaders can now see each rider or staff member's installed app version right beside their name in **Manage Riders** and the **Logins** list (Green = up to date, Amber = outdated, Gray `v?` = older build) with zero extra background polling.
+
 ## Version 3.0.57 (2026-12-12)
 
 ### Cart Notes, Manual Item Reordering & Clean Customer Store List
