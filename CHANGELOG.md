@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.63 (2026-12-14)
+
+### Rider Status & Logins Permission Protection
+* **Ordinary Riders Can No Longer Force-Change Other Riders' Status:** Locked down the **Logins** tab and central dispatch controls so ordinary riders cannot tap another rider's row to force them into **Available**, **Catering**, **Break**, **End Shift**, **+ Time In**, **Edit Time In**, **Void Login**, or **Day-Off** changes. Only Admins, Inspectors, and Team Leaders with Force Status permission can modify other riders.
+* **Other Riders' Profiles Are Now View-Only:** When an ordinary rider opens another rider's profile card in **Logins** or **Rotations**, **Edit Profile** and **Set Day-Off** are hidden so riders can only change their own details.
+
 ## Version 3.0.62 (2026-12-14)
 
 ### Available Rider Lineup Fix When Credit-Based Catering Is On
