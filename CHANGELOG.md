@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.62 (2026-12-14)
+
+### Available Rider Lineup Fix When Credit-Based Catering Is On
+* **Available Riders Missing in Rotations Lineup:** Fixed a bug where turning on Credit-Based Catering caused funded **Available** riders to disappear from the **Rotations** lineup (`Available [0]`) after restarting or updating the app while other riders' credit balances had not finished loading yet.
+* **Live Credit Wallet Sync & Matching Lineup Count:** Automatically loads all riders' credit wallets when Credit-Based Catering is on (and when tapping **Refresh**), updates the Rotations lineup immediately whenever credit balances change, and keeps the top **Rotations** tab count synced with the **Available** list.
+
 ## Version 3.0.61 (2026-12-14)
 
 ### Natural Tour Voice-Over, Pick-Your-Own Topics & Instant Mid-Tour Close
