@@ -1,5 +1,32 @@
 # Lokalex App Release Notes
 
+## Version 3.0.66 (2026-12-16)
+
+### Store Account Rework & Direct Rider Chat, BIR-Compliant Delivery Summary, Customer Sign-Up & SMS OTP, Multi-Line Chat, Force Cater Auto-Msg & Catering Sync Fix
+* **[New]** **Full Store Account & Merchant Ecosystem Rework:** Admins can now create dedicated Store accounts with a complete Store Portal (Orders, Simple & Complex Menu Builder, Promo Banners, Store/Platform Vouchers, Live Sales & Commission Summary, 3-Way Customer-Store-Rider Order Chat, Direct Store-to-Rider Chat, and Direct Customer Order creation). Riders can claim live Store Orders with one-tap Store Call/Copy and confirm item availability, and legacy empty store bucket rows are filtered out.
+* **[New]** **BIR-Compliant Delivery & Payment Summary (Wizard & SmartCart):** Replaced Official Receipt wording across previews, images, text summaries, chat captions, and exported filenames (`lokalex_delivery_summary_*.png`) with `DELIVERY & PAYMENT SUMMARY`, added `Order Ref: #LKX-YYYYMMDD-XXXX`, separated `MERCHANT ITEM(S) (Pass-Through Reimbursement)` (with optional store tags and `Item Subtotal`) from `DELIVERY & SERVICE FEES` (`Delivery Fee` and `Handling Fee`), updated total callouts to `TOTAL PAYABLE TO RIDER (Cash on Delivery or Rider's GCash)`, updated GCash labels to `PAY DIRECTLY TO RIDER'S GCASH` / `Rider GCash Name:`, and added the bold non-tax disclaimer above the thank-you footer.
+* **[Fixed]** **Customer Sign-Up Location Picker, Split Address Fields & Optional SMS OTP:** Fixed the Philippines Region → Province → City/Municipality → Barangay selector failing to load in release APKs, split House No., Street, and Landmark into three separate inputs, and added optional prepaid Philippine SMS OTP verification (Semaphore / PhilSMS, configurable in Admin Menu → SMS OTP Settings).
+* **[Fixed]** **Multi-Line Chat Input for Store & Customer Chats:** Enabled smooth multi-line message typing across Store Direct Rider Chat, 3-Way Order Chat, and Customer Direct Rider Chat instead of limiting messages to a single horizontal line.
+* **[New]** **Optional Force Cater Auto-Message:** Admins, Inspectors, and Team Leaders can now toggle an optional per-order Auto-Message (OFF by default, with customizable template in Admin Auto-Message Settings) when Force Catering a customer to notify them which rider was assigned.
+* **[Fixed]** **Stale Multi-Customer Catering Sync & Move-to-Inbox Cleanup:** Fixed an issue where cancelling one customer from a multi-customer rider or moving a customer back to Inbox could leave that customer stuck under the old rider on other riders' phones.
+
+## Version 3.0.65 (2026-12-15)
+
+### Back-Swipe Close Confirmation, True #1 Lineup Ringing (Even in Pill Mode), Accurate Queue Rank & Instant Low-Data Update Alerts
+* **Back Button & Back-Swipe Now Close the Open Screen With Confirmation:** Pressing Back or swiping Back inside the **Cart Wizard** (any step), **Photo Editor**, **Camera**, **Commission**, **Directory**, **Store Menus**, **Menu**, **Customer Store/Cart/Order views**, or settings screens now asks for confirmation before closing that window instead of accidentally minimizing the app or losing work.
+* **Real Ringing Effect When You're #1 in Lineup (Works in Pill Mode Too):** Reaching **#1 in the Available lineup** now plays a real looping phone ring and vibration — even when minimized in **Pill Mode** or when your screen is off, and even if your Inbox chat chime is muted. While ringing in Pill Mode, the floating pill stays bright and pulses **`🔔 #1 NEXT!`** — tapping the pill (or **Acknowledge & Stop Alarm**) stops the ring immediately. Admins who line up as Available now receive `#1` ringing too.
+* **No More False "#1" Flash When Going Available:** Fixed a bug where both riders and admins could briefly see **`#1`** (or the *"Ikaw na ang Sunod!"* popup) for a second right after tapping **Available** before moving to their true spot in line. The app now applies cooldown immediately, refreshes receipts before reporting your lineup position, and waits briefly for confirmation before ringing.
+* **Instant, Ultra-Low-Data Update Notifications (Riders, Admins & Customers):** Online riders and admins are now alerted within seconds whenever a new app update is published (using ~0.2 KB), and customers/reopening users get a tiny ~250-byte check on open/resume (with a 5-minute cooldown and zero automatic APK downloads). New updates show a one-time notification, a dismissible **Update Available** banner, and a **`NEW`** badge in the Menu — while actually saving data by skipping full release history on routine syncs.
+
+## Version 3.0.64 (2026-12-15)
+
+### Cleaner Live Chat, Faster App, Working Old Photos & Menu Camera Mode
+* **No More Mixed-Up Customer Messages:** Fixed a bug where switching chats quickly could briefly show messages from another customer inside the wrong chat thread.
+* **Unread Chats Stay Unread for Other Riders:** Opening a customer's chat now marks it as read only on your phone instead of clearing the unread alert for every other rider. The "Seen by" stamp at the bottom of the chat still shows who has viewed it.
+* **Less Lag After Long Use & Switching Apps:** Reduced heavy background refreshes, trimmed chat memory, smoothed out the floating pill, and made the App Tour voice load only when you actually start a tour so the app stays snappy even after hours of use.
+* **Old Sent Photos Load Reliably Again:** Kept permanent photo links instead of letting expiring Facebook links overwrite them, and added automatic link refresh when opening older photos that previously failed to load.
+* **Take Single or Multiple Menu Photos & Edit Saved Menus in Live Chat:** Inside **Live Chat → Menu → Add / Manage Store Menus**, riders can now snap a **Single Shot** or **Multi-Shot (Bulk)** photos straight from the camera instead of leaving the app. Riders can also tap **Edit** on any store menu photo (in Manage Store Menus or inside the chat photo viewer) to crop, draw, or blur and save the updated menu straight back to the database — ordinary non-menu chat photos are never saved to the store menu database.
+
 ## Version 3.0.63 (2026-12-14)
 
 ### Rider Status & Logins Permission Protection
