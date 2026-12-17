@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.69 (2026-12-18)
+
+### Admin Privileges Toggle Switch (Full Rider Mode) & Photo Editor Whites/Blacks Intensity
+* **[New]** **Personal Admin Privileges Toggle Switch (Full Rider Mode):** Logged-in Admin accounts can now toggle **`🛡️ Admin Privileges`** **ON** or **OFF** directly inside the **Lokalex Menu**. When turned **OFF**, the app switches into **Full Rider Mode** — hiding Admin Settings and Force/Ban/Delete controls, enforcing ordinary rider credit gates, daily break limits, lineup queue rules, and showing your own rider commission while leaving Inspector/TL accounts and other Admins unaffected (automatically resets ON at logout).
+* **[New]** **Photo Editor Whites & Blacks Intensity Sliders:** Added dedicated **`Whites`** and **`Blacks`** tonal intensity sliders (`-100` to `+100`) inside the Photo Editor **Adjust** tool to selectively brighten/tame highlight whites (menu paper) and deepen/lift shadow blacks (printed text/ink) without shifting midtones, with live preview and full-HD export.
+
 ## Version 3.0.68 (2026-12-17)
 
 ### Camera Autofocus & Manual Focus, Spotlight Anti-Glare, Editor Auto Enhance Text Clarity, Unobstructed Tool Dock & 1x–6x Zoom
