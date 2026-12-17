@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.68 (2026-12-17)
+
+### Camera Autofocus & Manual Focus, Spotlight Anti-Glare, Editor Auto Enhance Text Clarity, Unobstructed Tool Dock & 1x–6x Zoom
+* **[New]** **Camera Autofocus (AF) & Manual Focus (MF) + Tap-to-Focus/Meter:** Added an **`AF / MF`** toggle pill to the in-app camera with continuous autofocus + animated Tap-to-Focus/Meter (`AF`) reticle, plus a Manual Focus distance slider (`Macro` / `0.5m` / `∞` presets) with non-linear close-up precision, `AE`-only tap metering while in `MF`, and fixed-focus sensor protection on ultrawide/front lenses.
+* **[New]** **Camera & Photo Editor Spotlight Anti-Glare (Light Reflection Suppression):** Added a **`✨ Anti-Glare`** toggle in the Camera (with highlight-safe `-1 EV` protection and max-quality capture) and an **`Anti-Glare` (0–100)** slider in the Photo Editor to remove bright spotlight/ceiling washout while preserving natural lighting and saturated colors.
+* **[New]** **Photo Editor Auto Enhance & Clarity for Crisp Fonts/Text:** Added a 1-tap **`✨ Auto`** button on the bottom zoom strip plus **`✨ Auto Enhance`** and **`Clarity` (0–100)** sliders inside **Adjust** to balance dim shadows and sharpen small menu prices and text without boosting background grain (live preview + full HD export).
+* **[Improved]** **Unobstructed Photo Editor Tool Dock & 1×–6× Focal Pinch-Zoom:** Moved the floating tool rail into a dedicated docked bar below the canvas (or beside it in Landscape) so tools never cover the image, and added `1.0×–6.0×` pinch-zoom, panning, `Fit 1x`, and `Pan` lock for refined corner/drawing precision.
+
 ## Version 3.0.67 (2026-12-17)
 
 ### Photoshop-Style Perspective Straighten, Upgraded Camera Auto-Crop, Smoother Live Chat, Multi-Customer Catering & Double-Pill Fixes
