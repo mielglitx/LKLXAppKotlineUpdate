@@ -1,5 +1,14 @@
 # Lokalex App Release Notes
 
+## Version 3.0.67 (2026-12-17)
+
+### Photoshop-Style Perspective Straighten, Upgraded Camera Auto-Crop, Smoother Live Chat, Multi-Customer Catering & Double-Pill Fixes
+* **[New]** **Photo Editor Perspective Straighten (Auto & Manual Edge Detection):** Added a Photoshop-style Perspective tool inside the HD Photo Editor (available across Chat Viewer, Camera Preview, Gallery Picker, and Store Menu DB editing) with automatic edge detection, 4 draggable corners + 4 edge midpoint handles, 3×3 projective alignment grid, live 2.5× corner magnifier loupe, convexity guard, and non-destructive Apply / Re-Adjust / Reset Original.
+* **[Improved]** **Upgraded Camera Auto-Crop Edge & Rectangle Detection:** Rebuilt menu/document edge detection with multi-pass hysteresis edges, color-aware contrast, border-background sheet segmentation, outer-inward 4-line fitting, centroid-angle corner ordering for tilted sheets, wider close-up/small-card support (8%–97% frame area), and viewport-aligned live preview locking.
+* **[Improved]** **Smoother Live Chat Performance:** Moved gallery/camera photo preparation, bitmap compression, and local SQLite cache writes off the screen thread, added instant sending bubbles for documents, eliminated duplicate post-send list rebuilds, isolated keyboard animations from message bubbles, replaced heavy subcomposed photo tiles with compact `AsyncImage` thumbnails, and cached cart draft lookups in memory.
+* **[Fixed]** **Done Chat & Same-Day Repeat Order Sync Fixes:** Fixed Done chats staying marked as Catered when a rider is still catering another customer, prevented earlier same-day Done receipts from purging a customer's second active order, stopped auto-reopen from pulling actively catered chats back into Inbox, and fixed same-day Done timestamps to update the latest uncompleted receipt.
+* **[Fixed]** **Double Floating Pill Fix:** Fixed rapid app-switching lifecycle races that could leave a frozen duplicate floating pill on screen alongside the live pill.
+
 ## Version 3.0.66 (2026-12-16)
 
 ### Store Account Rework & Direct Rider Chat, BIR-Compliant Delivery Summary, Customer Sign-Up & SMS OTP, Multi-Line Chat, Force Cater Auto-Msg & Catering Sync Fix
