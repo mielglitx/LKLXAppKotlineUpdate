@@ -1,5 +1,14 @@
 # Lokalex App Release Notes
 
+## Version 3.0.70 (2026-12-19)
+
+### QR Ph Top-Up, Battery & Screen-Off Keep-Awake, Reply Linking & Permanent Attachment Retention, Customer Message Edit Sync & Cleaner Update Banner
+* **[New]** **QR Ph Rider Credit Top-Up (Separate Fees per Method):** Riders can now top up credits via **QR Ph** in addition to **GCash**, with separate admin-configurable fee percentages and enable toggles per payment method.
+* **[New]** **Battery Optimization Guide & Screen-Off Keep-Awake Fix:** Added a one-tap **Battery Optimization** setup dialog (in the Menu and top banner) and upgraded the background service (`remoteMessaging`, `WifiLock`, 45-second Doze-proof heartbeat, and screen-off recovery) so chats and lineup alerts stay alive with the screen off.
+* **[Fixed]** **Customer Reply Linking & Older Message Preview:** Fixed replies failing to link to older messages or multi-photo bundles, added quote photo thumbnails, and tapping an earlier quoted message now opens an in-app preview dialog with clickable photos and documents.
+* **[New]** **Permanent Retention for Customer Attachments:** Incoming customer documents, photos, and voice messages are now permanently archived (skipping videos to protect storage), backed by persistent local document caching (`retained_docs`), expired Facebook link refresh, and automatic backfill.
+* **[Fixed]** **Customer Message Edits & Cleaner Update Banner:** Fixed live customer edited messages syncing reliably in chat, and simplified the **Update Available** banner to display only the new version number.
+
 ## Version 3.0.69 (2026-12-18)
 
 ### Admin Privileges Toggle Switch (Full Rider Mode) & Photo Editor Whites/Blacks Intensity
