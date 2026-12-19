@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.71 (2026-12-19)
+
+### Instant Chat Card Sync, Clickable Links & Phone Numbers in Messages, and Screen-Off Notification Reliability Fix
+* **[Fixed]** **Chat Card vs. Chat Content Sync & Delay Fix:** Fixed chat cards lagging behind new messages or showing stale previews by syncing `_chatList` previews, timestamps, unread badges, and descending sort order immediately when real-time messages arrive or are edited, fixing device clock-skew shadowing newer server updates in `mergeCanonicalChatMeta`, and canonicalizing optimistic chat card keys.
+* **[New]** **Directly Clickable Phone Numbers, Links & Emails in Chat:** Phone numbers, URLs, Google Maps pins, and email addresses inside chat bubbles (Live Chat, Quoted Previews, Store Order Chats, and Customer Order Chats) are now directly tappable with clean action sheets (Call, SMS, Copy, Open in Browser / Maps, Email) while preserving long-press message options and removing duplicate bottom pills.
+* **[Fixed]** **Screen-Off Notification Reliability, Diagnostics & 10s Self-Test:** Fixed API 29–33 foreground service startup, extended wake-lock hold on screen-off heartbeats with 40-second delta catch-up and immediate reconnect on timeout, added bounded fallback delta sync in `LokalexKeepAliveReceiver`, and added a Live Notifications & Service Check plus a `Test Screen-Off Alert (10s)` button inside the Battery Optimization dialog.
+
 ## Version 3.0.70 (2026-12-19)
 
 ### QR Ph Top-Up, Battery & Screen-Off Keep-Awake, Reply Linking & Permanent Attachment Retention, Customer Message Edit Sync & Cleaner Update Banner

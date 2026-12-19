@@ -1,18 +1,26 @@
 {
-    "version":  "3.0.70",
-    "versionName":  "3.0.70",
-    "versionCode":  370,
-    "nativeVersion":  "3.0.70",
-    "url":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.70.apk",
+    "version":  "3.0.71",
+    "versionName":  "3.0.71",
+    "versionCode":  371,
+    "nativeVersion":  "3.0.71",
+    "url":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.71.apk",
     "fallbackUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release.apk",
-    "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.70.apk",
-    "checksum":  "0dc3d9d1ffa33872bb4f948628be8c4726006a384d9762306fd15f4e072ebe1b",
-    "updatedAt":  "2026-12-18T23:44:20.000Z",
-    "notes":  "Lokalex Native v3.0.70 (Build 370): Added QR Ph Rider Credit Top-Up alongside GCash with separate admin-configurable fees per payment method; added an interactive Battery Optimization setup guide and upgraded background keep-awake (remoteMessaging service type, WifiLock, 45s Doze-proof alarm, and screen-off recovery) so the app stays connected when the screen is off; fixed customer reply linking for older messages and multi-photo bundles with quote thumbnails and an on-tap preview dialog; added permanent attachment retention for incoming customer documents, photos, and voice messages (plus persistent local retained_docs cache, expired FB link refresh, and Supabase backfill); fixed live customer message edits; and simplified the Update Available banner to show only the new version number.",
+    "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.71.apk",
+    "checksum":  "18e224a7ce75d2874e52d3ed401525c4614b2d054fb219d5483cd81f5c1529a5",
+    "updatedAt":  "2026-12-19T02:48:50.748Z",
+    "notes":  "Lokalex Native v3.0.71 (Build 371): Fixed chat card preview delay and mismatch by syncing real-time messages directly to chat cards with instant descending re-sort and clock-skew protection; made phone numbers, URLs, map links, and emails directly clickable inside chat bubbles (removing duplicate bottom pills) with contextual action dialogs; and fixed screen-off notification reliability (API \u003c 34 foreground service compatibility, wake-locked screen-off delta catch-up, live notification/service diagnostics, and a 10-second Screen-Off Alert self-test).",
     "isApkUpdate":  true,
     "isApkOnly":  true,
     "forceApk":  true,
     "releases":  [
+                     {
+                         "versionName":  "3.0.71",
+                         "versionCode":  371,
+                         "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.71.apk",
+                         "releaseDate":  "2026-12-19",
+                         "headline":  "Instant Chat Card Sync, Clickable Links \u0026 Phone Numbers in Messages, and Screen-Off Notification Reliability Fix",
+                         "notes":  "Lokalex Native v3.0.71 (Build 371): Fixed chat card preview delay and mismatch by syncing real-time messages directly to chat cards with instant descending re-sort and clock-skew protection; made phone numbers, URLs, map links, and emails directly clickable inside chat bubbles (removing duplicate bottom pills) with contextual action dialogs; and fixed screen-off notification reliability (API \u003c 34 foreground service compatibility, wake-locked screen-off delta catch-up, live notification/service diagnostics, and a 10-second Screen-Off Alert self-test)."
+                     },
                      {
                          "versionName":  "3.0.70",
                          "versionCode":  370,
@@ -34,8 +42,8 @@
                          "versionCode":  367,
                          "apkUrl":  "https://raw.githubusercontent.com/mielglitx/LKLXAppKotlineUpdate/main/app-release-v3.0.67.apk",
                          "releaseDate":  "2026-12-17",
-                         "headline":  "Photoshop-Style Perspective Straighten, Upgraded Camera Auto-Crop, Smoother Live Chat, Multi-Customer Catering & Double-Pill Fixes",
-                         "notes":  "Lokalex Native v3.0.67 (Build 367): Photoshop-style Perspective Straighten tool in Photo Editor (Auto & Manual edge detection with 4-corner/4-edge handles, 3x3 projective grid, and live 2.5x corner magnifier loupe); upgraded Camera Auto-Crop rectangle & color/luma edge detection; smoother Live Chat performance (off-main-thread photo prep & SQLite writes, instant document bubbles, lighter AsyncImage thumbnails, and cached cart drafts); fixed Done chats staying Catered on multi-customer riders, same-day repeat order Inbox reopen & Done receipt timestamp bugs; and fixed double floating pill."
+                         "headline":  "Photoshop-Style Perspective Straighten, Upgraded Camera Auto-Crop, Smoother Live Chat, Multi-Customer Catering \u0026 Double-Pill Fixes",
+                         "notes":  "Lokalex Native v3.0.67 (Build 367): Photoshop-style Perspective Straighten tool in Photo Editor (Auto \u0026 Manual edge detection with 4-corner/4-edge handles, 3x3 projective grid, and live 2.5x corner magnifier loupe); upgraded Camera Auto-Crop rectangle \u0026 color/luma edge detection; smoother Live Chat performance (off-main-thread photo prep \u0026 SQLite writes, instant document bubbles, lighter AsyncImage thumbnails, and cached cart drafts); fixed Done chats staying Catered on multi-customer riders, same-day repeat order Inbox reopen \u0026 Done receipt timestamp bugs; and fixed double floating pill."
                      },
                      {
                          "versionName":  "3.0.66",
