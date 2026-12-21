@@ -1,5 +1,16 @@
 # Lokalex App Release Notes
 
+## Version 3.0.72 (2026-12-22)
+
+### Screen-Off Reliability & Smooth Chat Scroll, Passwordless Login & Multi-Location Profiles, Advance Orders Calendar, Pathfinder Map Search & Satellite Mode, Apple/Google Maps Conversion, and Server-Only Full Booking Mode
+* **[Fixed]** **Off-Screen Reliability, Zero-Lag Messaging & Chat Scroll Anchor:** Improved background screen-off reliability, reduced lag when receiving messages, opened chat rooms directly at the latest message, and prevented automatic jumps to the bottom while scrolling through older chat history.
+* **[Fixed]** **Passwordless Login, Done Chats & Catch Cleanup:** Blank password login checks the database first with an optional Set-Password popup (`Skip & Sign In`); Done chats stay in Done (including standalone `👍` replies); and cancelled Catch requests clear cleanly across aliases without lingering banners.
+* **[New]** **Multiple Saved Customer Locations & Accurate Auto-GPS:** Displays all saved customer locations in Chat Info and Directory cards, and upgrades map/address pickers to acquire an accurate live GPS fix automatically on open.
+* **[New]** **Advance Orders Calendar Mode & Compact SOS Catch Banner:** Added a Calendar tab to Advance Orders (`1 hr` / `30 min` slots, `6AM–10PM` / `24h` toggle, multiple bookings per slot, delivered filter) and compacted SOS Catch banners so long reasons never bloat the screen.
+* **[New]** **Pathfinder Live Map, Place Search, Instant Link Jump & Satellite Mode:** Added an embedded live Rider+Customer map to Live GPS, added place search and instant Google/Apple Maps link jump to the map picker, and added a free **`🛰️ Sat` / `🗺️ Map`** (Esri World Imagery + Labels) toggle across app map modals and customer web maps.
+* **[New]** **Apple Maps & Google Maps Link Conversion + Add as Customer Location:** Clicking any Apple Maps or Google Maps link in chat converts it to a Google Maps URL, opens Google Maps directly, copies the converted link, or saves it directly to the customer's linked profile (as a new location or replacing main).
+* **[New]** **Full Booking Auto-Reply Mode (Server-Only + Admin Settings):** Added Admin **`🚫 Full Booking`** settings (Manual / Auto 0-Available modes, per-customer cooldown, `{customerFirstName}` template, live status pill) while keeping client-side sending disabled so multiple active riders never send duplicate replies.
+
 ## Version 3.0.71 (2026-12-19)
 
 ### Instant Chat Card Sync, Clickable Links & Phone Numbers in Messages, and Screen-Off Notification Reliability Fix
