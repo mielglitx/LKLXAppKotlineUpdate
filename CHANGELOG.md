@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.73 (2026-12-23)
+
+### Clean Single-Rider Catch Transfer, Ghost Old-Message Fix, and Repeating Catch SOS Ringtone
+* **[Fixed]** **Single-Rider Ownership After Catch Transfer:** Fixed caught customers remaining under both the original rider and the catching rider by forcing clean roster handoff for both riders (`isForcedCater = true`), letting SOS Catch bypass the `#1 Lineup Queue` check, and enforcing live single-owner filtering in Rotations and the active-catering cache.
+* **[Fixed]** **Old Customer Messages Reappearing as New (`rt_*` Ghost Bubbles):** Stopped `LokalexForegroundService` from synthesizing fake `rt_*` chat bubbles out of stale `customer_chat_meta` summaries, purged any previously cached `rt_*` ghost bubbles on startup/cleanup, and prevented `reopenChatToInbox` and non-message metadata/read-receipt updates from bumping message timestamps.
+* **[New]** **Repeating Catch SOS Ringtone & Silence Controls:** Added a looping screen-off–safe Catch SOS ringtone and urgent vibration (60s safety timeout, respects Silent/Vibrate mode) that automatically stops when caught, cancelled, or marked Done, with one-tap **`🔕 Silence`** controls on the notification and in-app SOS Catch banners.
+
 ## Version 3.0.72 (2026-12-22)
 
 ### Screen-Off Reliability & Smooth Chat Scroll, Passwordless Login & Multi-Location Profiles, Advance Orders Calendar, Pathfinder Map Search & Satellite Mode, Apple/Google Maps Conversion, and Server-Only Full Booking Mode
