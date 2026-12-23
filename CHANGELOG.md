@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.74 (2026-12-23)
+
+### Smart Screen Resolution & DPI Checker and Silent Smart Boundary Auto-Adaptor
+* **[New]** **Smart Screen Resolution & DPI Checker:** Added live hardware/window resolution, exact DPI & bucket, aspect ratio, orientation, multi-window/split-screen, layout tier (Ultra-Compact through Tablet), and usable safe-area (dp excluding status bar, navigation bar, cutouts, and open keyboard) inspection across the app and inside **UI & Display Settings**.
+* **[New]** **Silent Smart Boundary Checker & Auto-Adaptor:** Added measure-pass `smartBoundaryFit` and `smartModalBounds` guards across header/tab/dock chrome, root theme, and core modals (Menu, UI Settings, Map Picker, Advance Orders, Full Booking, Directory, Chat Profile/Link dialogs, and Fullscreen modals) that silently detect and adapt any element or modal exceeding usable screen bounds with damped anti-oscillation protection.
+* **[New]** **Live Boundary Health & Safe-Area Debug Overlay:** Added a live Boundary Health & Auto-Adjustments card with a **Re-Scan** button plus an optional **Show Safe-Area Overlay** toggle inside **UI Settings** (available to all riders).
+
 ## Version 3.0.73 (2026-12-23)
 
 ### Clean Single-Rider Catch Transfer, Ghost Old-Message Fix, and Repeating Catch SOS Ringtone
