@@ -1,5 +1,28 @@
 # Lokalex App Release Notes
 
+## Version 3.0.77 (2026-12-25)
+
+### Accurate #1 Lineup Alarm, Exact Grouped-Photo Replies, Working Send-to-Many Broadcast & False-Failed Message Fix
+* **[Fixed]** **No False "Failed to Send" on Delivered Messages:** Prevented successfully delivered text and media messages from being marked as failed after temporary timeouts, added server-confirmation checks before any failed downgrade, and healed confirmed messages automatically when loading chat history.
+* **[Fixed]** **Reliable #1 Lineup Alarm Without Random Triggers:** Unified `#1` lineup alerts through a single guarded controller with an 8-second anti-bounce grace window, prevented old cooldown/available timestamps from carrying over during live updates, refreshed receipts when riders become Available, and tightened push target checks (while still ringing immediately when you are the only Available `#1` rider).
+* **[Fixed]** **Pinpoint Specific Photos When Customers Reply to a Group:** Multi-photo replies now show the exact photo thumbnail and label (e.g., `📷 Photo 2 of 4`) instead of always showing Photo #1, and tapping the reply preview opens the fullscreen viewer directly on that exact photo.
+* **[New]** **Working Send to Many (Broadcast) with Categorized Groups:** Connected Send to Many to real Messenger & Web Hub message delivery with live progress and Sent/Failed summaries, loaded full customer lists from Supabase, and added 4 categorized recipient groups — **Inbox**, **Done**, **Applicant**, and **Choice Customer** (excluding banned and store chats).
+
+## Version 3.0.76 (2026-12-23)
+
+### Refined Camera Tap-to-Target Auto-Crop, Cleaner Portrait Camera & Accurate Release Changelog
+* **[Improved]** **Tapped-Item Auto-Crop Precision:** Added connected surface region growing and adaptive span-clamped border scanning around the tapped point, lowered minimum size thresholds for tapped items (~2.5% area / ~7.5% side), and tightened 4-side real-edge scoring so off-center taps on menus, signs, or smaller screens lock tightly without stretching onto nearby walls or tables.
+* **[Fixed]** **Cleaner Portrait Camera Bar:** Removed the duplicate bottom "Target Locked • Reset" bar in Portrait mode, keeping only the compact top reset pill so the camera preview has more space.
+* **[Fixed]** **Accurate Release Notes & Changelog Timeline:** Fixed a legacy duplicate-version bug that caused the current version's changelog to show old v2.8.5 notes, and restored complete in-app release entries for v3.0.71 through v3.0.76.
+
+## Version 3.0.75 (2026-12-23)
+
+### Smooth Lag-Free Live Chat, TL Privileges Live Sync & Enforcement, Done-in-Inbox Fix, Tap-to-Target Auto-Crop, Easier Edge Crop Handles & Map Fixes
+* **[Fixed]** **TL Privileges Live Sync, Persistence & Individual Enforcement:** Team Leader powers now sync live to both riders and roster rows via Realtime (and on Refresh), persist reliably across app restarts, surface save failures instead of silently succeeding, and enforce individual toggles even when global TL Admin Powers is OFF.
+* **[Improved]** **Smooth Lag-Free Live Chat, Keyboard, Typing & Attachment Sending:** Eliminated unnecessary full-screen theme/IME recompositions, stabilized message touch handlers, added fast in-memory optimistic chat updates and background audio/video sends, replaced heavy photo-picker tiles with cached thumbnails, and downsampled outbound image copies off the main thread.
+* **[Fixed]** **Done Chats Staying in Inbox Fix:** Updated Done and Cancel flows to reliably refresh `updated_at` metadata, stopped farewell auto-messages or slight clock skew from reopening completed threads into Inbox, and switched Refresh All to pull full chat updates.
+* **[Improved]** **Camera Tap-to-Target Auto-Crop, Easier Edge Crop Handles & Map Fixes:** Tapping the camera preview now focuses the lens AND locks Auto-Crop onto the tapped menu/document with an on-screen target reticle; added safe inset padding, larger touch hit areas, and grab halos for edge crop handles; capped Esri Satellite zoom to prevent gray missing-data tiles; and fixed the Map Picker search bar layout.
+
 ## Version 3.0.74 (2026-12-23)
 
 ### Smart Screen Resolution & DPI Checker and Silent Smart Boundary Auto-Adaptor
