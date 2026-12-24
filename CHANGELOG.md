@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.78 (2026-12-25)
+
+### Reworked Full Booking Mode: Wait for Yes/No Reply, Paragraph Keyword Auto-Lineup & Independent Toggles
+* **[New]** **Stateful Full Booking Wait-for-Reply (Yes/No):** Full Booking now asks customers if they are willing to wait and enters a Waiting Yes/No state (with a live `⏳ Waiting Yes/No` Inbox badge) without spamming duplicate prompts while they reply.
+* **[New]** **Paragraph-Safe Keyword Auto-Lineup:** Detects configurable YES/Lineup keywords anywhere inside a customer's paragraph (avoiding false matches like `no` in `ano`/`Norte` or `ok` in `Coke`), automatically adding willing customers to the Order Lineup (`#1 LINEUP`) and sending an optional confirmation reply with their queue position.
+* **[New]** **Polite Decline Handling & Auto-Done:** Recognizes NO/decline phrases (including polite declines like *"Sige po, next time na lang"*), optionally sends a polite closing reply, and can automatically move declined chats to Done.
+* **[New]** **5 Independent Full Booking Toggles & Live Paragraph Tester:** Added separate ON/OFF toggles inside **Admin → Full Booking Settings** for **Wait for Yes/No Reply**, **Auto-Lineup on YES**, **Send Next Reply on YES**, **Send Next Reply on NO**, and **Auto-Move to Done on NO**, plus a built-in **Live Paragraph Tester**.
+
 ## Version 3.0.77 (2026-12-25)
 
 ### Accurate #1 Lineup Alarm, Exact Grouped-Photo Replies, Working Send-to-Many Broadcast & False-Failed Message Fix
