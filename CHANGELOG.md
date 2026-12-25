@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.79 (2026-12-25)
+
+### Instant Chat Folder Sync, Dangling Chat Room Fix & Advance Orders Done/Cancel Confirmation
+* **[Fixed]** **Chat Cards Move Folders Immediately Without Clicking:** Fixed merge tie-breaking and sticky Applicant/Catering folder rules, stopped stale screen cache from overriding fresh repo updates, and ensured live folder, status, and rider assignment changes are never skipped as read-receipt echoes.
+* **[Fixed]** **No Dangling Chat Room When Nothing Is Selected:** Automatically clears the right-pane conversation whenever the open chat moves out of the active folder (such as Completed or Catered away), keeping the left chat list and open chat room strictly in sync.
+* **[Improved]** **Advance Orders Done & Cancel Confirmation Guard:** Added a confirmation dialog before marking an advance order Delivered or Cancelled in both List and Calendar views — with a prominent warning when the order is scheduled for a future date/time — preventing accidental taps from hiding upcoming bookings.
+
 ## Version 3.0.78 (2026-12-25)
 
 ### Reworked Full Booking Mode: Wait for Yes/No Reply, Paragraph Keyword Auto-Lineup & Independent Toggles
