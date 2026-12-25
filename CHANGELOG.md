@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.80 (2026-12-26)
+
+### Full Booking Active Time Span, Live Customer Line Queue Updates & Alphabetical Manage Modal
+* **[New]** **Full Booking Auto-Message Active Time Span:** Added an ON/OFF Manila-time (Asia/Manila) schedule inside Admin → Full Booking Settings with native Start/End time pickers, quick presets (8AM–9PM, 7AM–10PM, 9AM–8PM), overnight window support, and a live Active/Paused banner status so Full Booking auto-replies only send during the configured hours.
+* **[New]** **Live Customer Line Queue Sync & Auto-Update Messages:** Automatically recalculates #1, #2, #3... queue positions across active Inbox lined-up chats and sends atomic-locked Messenger updates both when a customer joins the queue and when they move up (#3 → #2 → #1), with an ON/OFF toggle and editable template ({customerFirstName}, {lineupPosition}, {queueTotal}).
+* **[Improved]** **Alphabetical Sorting in Manage Modal & Admin Settings:** Sorted the Rider Accounts List, TL Permissions, Rider Features, and Admin Settings menu items alphabetically (A–Z) for faster scanning and toggling.
+
 ## Version 3.0.79 (2026-12-25)
 
 ### Instant Chat Folder Sync, Dangling Chat Room Fix & Advance Orders Done/Cancel Confirmation
