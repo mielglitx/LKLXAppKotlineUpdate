@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.81 (2026-12-27)
+
+### Normal Ops Auto-Chat & Menu Browser, Full Booking Cancel/Queue Fixes & Send-to-Many Keyboard Fix
+* **[New]** **Normal Operations Auto-Chat & Numbered Store Menu Browser:** Added Admin → Auto-Chat (Normal) settings for normal operations when riders are available. Greets customers with numbered choices (1 for available menus or 2 to talk to a rider), sends Admin-allowed store menus sorted alphabetically (1 - ..., 2 - ...) with saved menu photos on number or store-name reply, stops automation automatically on rider handoff or human reply (resetting on Done), and sends a customizable No Rider Logged In message recommending menu browsing whenever 0 riders are logged in.
+* **[New]** **Customer Self-Cancel While Lined Up (Full Booking):** Detects food-safe lineup cancellation messages while a customer is queued (ignoring phrases like "no drinks" or "no spicy"), automatically removes them from the lineup, optionally moves them to Done, sends an editable Customer Cancel Message (inside Admin → Full Booking Settings), and immediately notifies remaining lined-up customers of their updated queue position.
+* **[Fixed]** **Instant Lineup Queue Updates & No Duplicate Re-Prompting:** Prevented already-lined-up customers from being re-asked or shown wrong queue numbers (#7 while still #5), and fixed instant #2 → #1 queue shift notifications by triggering lineup sync strictly after metadata updates across claim, cater, done, cancel, ban, applicant, and follow-up actions plus a debounced cross-device Realtime sync backup.
+* **[Fixed]** **Send to Many Keyboard Overlap & Search Row Clipping:** Updated the Send to Many broadcast dialog to edge-to-edge IME resizing with a pinned header and Cancel/Send footer, automatic scroll-to-message when focused so the keyboard never blocks the text box or Send button, safe status-bar padding, and fixed "Clear" button clipping on narrow screens.
+
 ## Version 3.0.80 (2026-12-26)
 
 ### Full Booking Active Time Span, Live Customer Line Queue Updates & Alphabetical Manage Modal
