@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.82 (2026-12-27)
+
+### Normal Operations Auto-Chat Reliability Fixes & Broadcast Auto-Chat Protection
+* **[Fixed]** **Prevented False "Rider Replied" Stops on Normal Auto-Chat:** Stopped Facebook Business Suite Away/Closed auto-messages, Send to Many broadcasts, and fast Meta echoes of our own auto-replies from accidentally locking customer chats into "Handed off to Rider" mode.
+* **[Fixed]** **Immediate Reset When Saving or Re-Enabling Auto-Chat Settings:** Updating or turning ON Admin → Auto-Chat (Normal) now clears stale pre-save stop locks immediately instead of keeping customers blocked for the remainder of the cooldown window.
+* **[Fixed]** **Closed Busy-Fleet Dead Zone When Full Booking Is Paused or Off:** Normal Auto-Chat now still greets customers and offers the Menu / Rider choices whenever riders are logged in and Full Booking is OFF or outside its active Manila schedule.
+* **[Improved]** **Broadcast Auto-Chat Tagging:** Send to Many broadcasts now explicitly pass an isBroadcast flag to the messaging worker so broadcasts never silence Normal Auto-Chat even when the dispatch signature is unchecked.
+
 ## Version 3.0.81 (2026-12-27)
 
 ### Normal Ops Auto-Chat & Menu Browser, Full Booking Cancel/Queue Fixes & Send-to-Many Keyboard Fix
