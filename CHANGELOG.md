@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.83 (2026-12-27)
+
+### Auto-Chat (Normal) "Stop on Human Reply" Toggle
+* **[New]** **Stop on Human Reply Setting (Auto-Chat Normal):** Added a dedicated ON/OFF toggle inside Admin → Auto-Chat (Normal) → Talk to a Rider Handoff so Admins can choose whether manual rider or Page Admin replies pause Auto-Chat (ON, default) or keep menu browsing active (OFF).
+* **[Improved]** **Zero-Spam Menu Browsing During Active Rider Chats:** When Stop on Human Reply is turned OFF, Auto-Chat stays quiet on regular messages while a rider is chatting and responds when the customer explicitly types MENU (allowing store number or store name picks), while explicit customer RIDER handoffs still pause automation cleanly.
+
 ## Version 3.0.82 (2026-12-27)
 
 ### Normal Operations Auto-Chat Reliability Fixes & Broadcast Auto-Chat Protection
