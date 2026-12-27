@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.84 (2026-12-27)
+
+### Early End-Shift Penalty Enforcement Fix & Full Booking !menu / !rider Settings
+* **[Fixed]** **Early End-Shift Penalty Respects Live Admin Settings & Daily Passes:** Connected End Shift evaluation, clock-out saving, and rider credit wallet deductions directly to Admin → Early Out settings (enabled flag, target hours, grace period, per-hour rate, cap, and daily Early Shift Passes) so disabled penalties never warn, log, or deduct from riders, and fixed the Commission header rate label.
+* **[New]** **Menu Browsing During Full Booking (!menu):** Added an ON/OFF toggle and editable keywords inside Admin → Full Booking Settings so customers can type !menu (or menu) and browse saved A–Z store menus at any stage of Full Booking (initial prompt, waiting YES/NO, or while already lined up) without losing their queue spot.
+* **[New]** **Busy-Rider Reply During Full Booking (!rider):** Added an ON/OFF toggle, editable keywords, and customizable Busy-Rider Reply Message inside Admin → Full Booking Settings that keeps Full Booking active and invites customers who type !rider to reply YES to join the lineup (or !menu while waiting).
+
 ## Version 3.0.83 (2026-12-27)
 
 ### Auto-Chat (Normal) "Stop on Human Reply" Toggle
