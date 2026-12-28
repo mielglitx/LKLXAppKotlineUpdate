@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.85 (2026-12-28)
+
+### Reset-on-Done Cooldown Settings (Auto-Chat & Full Booking) & Post-Cancel Re-Prompt Fix
+* **[New]** **Reset-on-Done Cooldown for Auto-Chat (Normal) & Full Booking:** Added independent Reset on Done Cooldown chip pickers (Instant, 5m, 10m default, 15m, 30m, 1h, 3h) inside Admin → Auto-Chat (Normal) and Admin → Full Booking Settings. Post-delivery thank-you replies stay quiet during this window (while explicit MENU / !menu lookups still work) and reset cleanly afterward for new orders.
+* **[Fixed]** **No Full Booking Re-Prompt Right After Cancelling or Declining:** Updated cancel and decline flows to refresh the Full Booking cooldown with a post-cancel grace window and keep short polite goodbyes (like "Next time nalang" or "Thank you po") quietly in Done instead of reopening Inbox and re-asking the customer to line up.
+
 ## Version 3.0.84 (2026-12-27)
 
 ### Early End-Shift Penalty Enforcement Fix & Full Booking !menu / !rider Settings
