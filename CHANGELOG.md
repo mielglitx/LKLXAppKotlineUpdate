@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.86 (2026-12-29)
+
+### Emergency Chat Priority Override & Fast Reliable Store Menu Auto-Sending
+* **[New]** **Emergency Chat (Highest-Priority Override):** Added Admin → 🚨 Emergency Chat settings (and a top priority status banner that supersedes Full Booking while active) with Master ON/OFF switch, 1-tap presets (Weather, Holiday, Maintenance, Temp Pause), customizable {customerFirstName} message, per-customer cooldown, and an optional "Also Reply to Catering Chats" toggle (default OFF). When enabled, both Full Booking (including lineup queue updates, !menu, !rider, YES/NO) and Auto-Chat (Normal) are completely paused so only Emergency Chat sends.
+* **[Fixed]** **Store Menu Auto-Sending Stops Halfway on Large Menus:** Added reusable Meta attachment_id caching, fast chunked cold-cache dispatch, batched midIndex saves, upfront photo-list bubble population, and live metadata merging so 9–15 page store menus (such as Chowking, Mang Inasal, Towers Cafe, Coffee Cherry, and Jollibee Kiosk) finish reliably in seconds without hitting Cloudflare's 30-second cutoff or overwriting a rider's active Catering status or reply.
+
 ## Version 3.0.85 (2026-12-28)
 
 ### Reset-on-Done Cooldown Settings (Auto-Chat & Full Booking) & Post-Cancel Re-Prompt Fix
