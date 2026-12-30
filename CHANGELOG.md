@@ -1,5 +1,10 @@
 # Lokalex App Release Notes
 
+## Version 3.0.88 (2026-12-30)
+
+### Keyboard/IME Overlap Fix for Scheduled Auto-Chat & Emergency Chat Dialogs
+* **[Fixed]** **Scheduled Situation, Emergency Chat & Auto-Chat Keyboard Overlap:** Upgraded the Add/Edit Scheduled Situation editor and its parent Emergency Chat and Auto-Chat (Normal) dialogs to FullscreenEdgeToEdgeDialog with live IME padding, pinned header and Cancel/Save footer, and automatic scroll-to-textbox on focus so the Custom Message field is never hidden behind the on-screen keyboard.
+
 ## Version 3.0.87 (2026-12-30)
 
 ### Multi-Date Scheduled Auto-Chat & Emergency Chat, Instant Rider Registration & Customer/Rider Profile Save Fixes
