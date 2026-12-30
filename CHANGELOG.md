@@ -1,5 +1,13 @@
 # Lokalex App Release Notes
 
+## Version 3.0.87 (2026-12-30)
+
+### Multi-Date Scheduled Auto-Chat & Emergency Chat, Instant Rider Registration & Customer/Rider Profile Save Fixes
+* **[New]** **Multi-Date Scheduling Mode (Auto-Chat Normal & Emergency Chat):** Added reusable multi-date scheduling inside Admin → Auto-Chat (Normal) and Admin → 🚨 Emergency Chat so admins can configure multiple named situations with multi-date pickers, All Day or Manila Start–End time windows (including overnight wrap), custom per-situation messages ({customerFirstName}), Emergency Catering scope overrides, Normal Auto-Chat actions (Replace Welcome, Replace No-Rider, or Pause Auto-Chat), live ACTIVE NOW badges, and an active top Emergency banner.
+* **[Fixed]** **Instant New Rider Registration:** Parallelized database saves with real HTTP status verification, synced password RPC and role across riders, roster, and settings.userTypes, inserted newly registered riders into local caches and live lists immediately with Realtime broadcast and uncached roster refresh, and added a "Saving..." state in Manage Riders so the dialog only closes on verified success.
+* **[Fixed]** **Saving Customer Phone Number Preserves Saved Map Links:** Resolved the chat's linked or matched customer directory profile before saving phone numbers or editing/adding customers, reused the existing database key to avoid blank duplicates, and preserved existing saved map links, addresses, and extra locations on partial saves.
+* **[Fixed]** **Admin Editing Rider Details Saves & Persists to Database:** Stamped updatedAt on riders updates, mirrored edited phone, address, GCash, and name fields into roster, patched local caches immediately with a forced uncached refresh, preserved contact fields during Realtime roster updates, and replaced the misleading local-only confirmation with a real error toast while keeping edit mode open on failure.
+
 ## Version 3.0.86 (2026-12-29)
 
 ### Emergency Chat Priority Override & Fast Reliable Store Menu Auto-Sending
