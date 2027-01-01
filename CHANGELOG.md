@@ -1,5 +1,11 @@
 # Lokalex App Release Notes
 
+## Version 3.0.89 (2027-01-01)
+
+### Rewards Modal (ROTW & Incremental Attendance Discounts) & Instant Update Banner Detection
+* **[New]** **Rewards Modal (ROTW & Incremental Attendance Discounts):** Added a dedicated 🎁 Rewards modal in both the Rider Menu (read-only live progress & ROTW trophy card) and Admin Settings (moving ROTW from Commission Settings with a shortcut card left behind). Includes adjustable incremental commission discounts per consecutive present day, adjustable max discount cap, configurable start day, scheduled Day-Off streak preservation, ROTW stacking toggle, an optional Absence Recovery toggle (e.g. 3 absents = 3 present days before discounts resume), and per-rider One-Time Starting Discounts that grow while present and permanently reset to General Rules (0%) on any missed working day.
+* **[Fixed]** **Instant Update Display When Tapping the New Update Banner:** Opening the App Updates modal from the top update banner now immediately shows UPDATE READY, the one-tap Download & Install button, and the new version at the top of Package History without needing a manual refresh — backed by parallel Supabase + GitHub catalog merging, apkUrl in lightweight checks, and smart ETag bypass.
+
 ## Version 3.0.88 (2026-12-30)
 
 ### Keyboard/IME Overlap Fix for Scheduled Auto-Chat & Emergency Chat Dialogs
