@@ -1,5 +1,12 @@
 # Lokalex App Release Notes
 
+## Version 3.0.90 (2027-01-02)
+
+### Free For All Lineup Mode, Countdown Challenge & Store Menu Search Fixes
+* **[New]** **Free For All Lineup Mode (No Lineup):** Added ⚡ Free For All inside Admin → Lineup Rules so any logged-in Available rider with 0 active orders can cater immediately without waiting for #1 in line, while suppressing #1 lineup alarms and replacing rank numbers with Free / ⚡ indicators in Rotations and the top status pill.
+* **[New]** **Available-Rider Claim Countdown Challenge:** When a rider who is already Catering requests an additional inbox customer while other riders are still on the Available queue, ALL currently Available riders immediately receive a ringing Countdown Modal (duration customizable by Admin from 5s–180s, default 30s) with Cater Now and Pass buttons — if nobody accepts by 0s (or everyone passes), the customer is automatically and atomically assigned to the requesting rider.
+* **[Fixed]** **Store Menu Search & Legacy Menu Photo Sending:** Made all in-app store and menu search bars (Chat Store Menus, Directory, Manage Store Menus, and Auto-Chat Normal) ignore straight/curly apostrophes, hyphens, and punctuation (e.g. searching "Linas goto" or "Lina’s goto" finds "Lina's Goto & Mami"), and fixed menu photo resolution so valid unpacked local menu files are no longer rejected with "No valid menu photos found".
+
 ## Version 3.0.89 (2027-01-01)
 
 ### Rewards Modal (ROTW & Incremental Attendance Discounts) & Instant Update Banner Detection
